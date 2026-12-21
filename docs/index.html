@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summer 2027 Internships</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --ink: #1c1f24; --muted: #667085; --line: #e4e7ec;
+    --accent: #2f5bea; --accent-soft: #e8eefe; --good: #12805c; --good-soft: #e3f5ee;
+    --warn: #a15c07; --warn-soft: #fdf1dc; --hw: #6b3fd1; --hw-soft: #efe9fc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111317; --card:#1a1d23; --ink:#e7e9ee; --muted:#98a2b3; --line:#2a2f37;
+      --accent:#7c9bff; --accent-soft:#1f2a4a; --good:#4cc99a; --good-soft:#163328;
+      --warn:#f0b14a; --warn-soft:#3a2c12; --hw:#b49cff; --hw-soft:#2a2142; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); }
+  header { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line); padding:12px 14px 10px; }
+  .wrap { max-width:880px; margin:0 auto; }
+  h1 { font-size:19px; margin:0 0 2px; }
+  .sub { color:var(--muted); font-size:13px; }
+  .stats { display:flex; gap:14px; margin:8px 0; font-size:13px; color:var(--muted); flex-wrap:wrap; }
+  .stats b { color:var(--ink); font-size:15px; }
+  input[type=search], select { font:inherit; color:var(--ink); background:var(--card); border:1px solid var(--line); border-radius:10px; padding:9px 11px; }
+  input[type=search] { width:100%; }
+  .row { display:flex; gap:8px; margin-top:8px; }
+  .row select { flex:1; min-width:0; }
+  .chips { display:flex; gap:6px; overflow-x:auto; padding:8px 0 2px; scrollbar-width:none; }
+  .chip { flex:none; border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; padding:6px 12px; font:inherit; font-size:13px; cursor:pointer; }
+  .chip.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  main { padding:12px 14px 40px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin-bottom:10px; }
+  .card.done { opacity:.6; }
+  .top { display:flex; justify-content:space-between; gap:10px; align-items:flex-start; }
+  .co { font-weight:650; }
+  .role { margin:2px 0 6px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .badges { display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; }
+  .b { font-size:12px; border-radius:6px; padding:2px 7px; background:var(--accent-soft); color:var(--accent); }
+  .b.high { background:var(--good-soft); color:var(--good); }
+  .b.hw { background:var(--hw-soft); color:var(--hw); }
+  .b.warn { background:var(--warn-soft); color:var(--warn); }
+  .b.new { background:var(--warn-soft); color:var(--warn); }
+  .actions { display:flex; gap:8px; margin-top:10px; align-items:center; }
+  .apply { text-decoration:none; background:var(--accent); color:#fff; border-radius:10px; padding:8px 14px; font-weight:600; font-size:14px; white-space:nowrap; }
+  .actions select { flex:1; min-width:0; padding:7px 9px; font-size:14px; }
+  .more { display:block; width:100%; padding:12px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--ink); font:inherit; cursor:pointer; }
+  .empty { text-align:center; color:var(--muted); padding:40px 0; }
+  footer { border-top:1px solid var(--line); padding:16px 14px 40px; color:var(--muted); font-size:13px; }
+  footer button { font:inherit; font-size:13px; padding:7px 11px; border-radius:9px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; margin:4px 6px 0 0; }
+  textarea { width:100%; min-height:90px; margin-top:8px; font:12px monospace; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:8px; display:none; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Summer 2027 Internships</h1>
+    <div class="sub" id="updated">Loading…</div>
+    <div class="stats"><span><b id="sShown">0</b> shown</span><span><b id="sNew">0</b> new this week</span><span><b id="sApplied">0</b> applied</span></div>
+    <input type="search" id="q" placeholder="Search company, role or city (e.g. Austin, NVIDIA, embedded)">
+    <div class="chips" id="chips"></div>
+    <div class="row">
+      <select id="type"><option value="">All types</option><option>Hardware</option><option>Software</option><option>AI/ML</option></select>
+      <select id="fit"><option value="">Any fit</option><option value="High">High fit</option><option value="HM">High + Medium</option></select>
+      <select id="sort"><option value="fit">Best fit</option><option value="new">Newest</option><option value="co">Company A–Z</option></select>
+    </div>
+  </div>
+</header>
+<main class="wrap"><div id="list"></div><button class="more" id="more" hidden>Show more</button></main>
+<footer class="wrap">
+  <div>Your Applied status is saved in this browser. To move it to another phone or computer, copy it here and paste it there (or into <code>docs/data/applied.json</code> on GitHub so every device sees it).</div>
+  <button id="exportBtn">Copy my progress</button><button id="importBtn">Paste progress</button>
+  <textarea id="io" placeholder="Paste progress here, then press Paste progress again"></textarea>
+  <div style="margin-top:10px">Data: SimplifyJobs / Pitt CSC Summer 2027 list, refreshed daily. Filtered for U.S., Master's-eligible, no citizenship-only roles.</div>
+</footer>
+<script>
+const STATUSES = ["Not started","Applied","Online assessment","Interview","Offer","Rejected","Skipped"];
+const DONE = new Set(["Applied","Online assessment","Interview","Offer","Rejected","Skipped"]);
+const CHIPS = [
+  ["all","All"],["hw","🔧 Hardware picks"],["austin","Austin"],["texas","Texas"],["remote","Remote"],
+  ["boston","Boston"],["bay","Bay Area"],["seattle","Seattle"],["new","New (7 days)"],["todo","Not applied"],["applied","Applied"]
+];
+const PAGE = 60;
+let jobs = [], repoStatus = {}, local = {}, chip = "all", shown = PAGE;
+
+function loadLocal(){ try { return JSON.parse(localStorage.getItem("tracker-status") || "{}"); } catch(e){ return {}; } }
+function saveLocal(){ try { localStorage.setItem("tracker-status", JSON.stringify(local)); } catch(e){} }
+function statusOf(url){ return (local[url] && local[url].status) || (repoStatus[url] && repoStatus[url].status) || "Not started"; }
+function daysAgo(iso){ return Math.floor((Date.now() - new Date(iso + "T12:00:00").getTime()) / 864e5); }
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function safeUrl(u){ return /^https?:\/\//i.test(u) ? u : "#"; }
+
+const LOC = {
+  austin: /austin|cedar park|round rock|san marcos/i,
+  texas: /, tx\b|texas|austin|dallas|houston|san antonio|irving|frisco|plano|cedar park|mckinney/i,
+  remote: /remote/i, boston: /boston|cambridge, ma|waltham|needham|andover|woburn|burlington, ma/i,
+  bay: /san francisco|\bsf\b|san jose|santa clara|sunnyvale|palo alto|mountain view|menlo park|cupertino|milpitas|san mateo|redwood|fremont|newark, ca|oakland|emeryville/i,
+  seattle: /seattle|bellevue|redmond|kirkland/i
+};
+
+function matches(j){
+  const st = statusOf(j.url), loc = j.locations.join("; ");
+  if (chip === "hw" && !j.hardwarePick) return false;
+  if (LOC[chip] && !LOC[chip].test(loc)) return false;
+  if (chip === "new" && daysAgo(j.posted) > 7) return false;
+  if (chip === "todo" && DONE.has(st)) return false;
+  if (chip === "applied" && !DONE.has(st)) return false;
+  const t = document.getElementById("type").value; if (t && j.type !== t) return false;
+  const f = document.getElementById("fit").value;
+  if (f === "High" && j.fit !== "High") return false;
+  if (f === "HM" && j.fit === "Low") return false;
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  if (q && !(j.company + " " + j.role + " " + loc + " " + j.type).toLowerCase().includes(q)) return false;
+  return true;
+}
+
+function render(){
+  const sort = document.getElementById("sort").value;
+  let list = jobs.filter(matches);
+  if (sort === "new") list.sort((a,b) => b.posted.localeCompare(a.posted));
+  else if (sort === "co") list.sort((a,b) => a.company.localeCompare(b.company));
+  else list.sort((a,b) => (b.hardwarePick - a.hardwarePick) || (b.score - a.score) || b.posted.localeCompare(a.posted));
+  document.getElementById("sShown").textContent = list.length;
+  const out = list.slice(0, shown).map(j => {
+    const st = statusOf(j.url), d = daysAgo(j.posted);
+    const loc = j.locations.slice(0,3).join(" · ") + (j.locations.length > 3 ? " +" + (j.locations.length-3) : "");
+    const opts = STATUSES.map(s => `<option${s===st?" selected":""}>${s}</option>`).join("");
+    return `<div class="card${DONE.has(st)?" done":""}">
+      <div class="top"><div><div class="co">${esc(j.company)}</div><div class="role">${esc(j.role)}</div></div></div>
+      <div class="meta">${esc(loc)} · posted ${d <= 0 ? "today" : d + "d ago"}</div>
+      <div class="badges">
+        ${j.hardwarePick ? '<span class="b hw">🔧 Hardware pick</span>' : ""}
+        <span class="b${j.fit==="High"?" high":""}">${j.fit} fit</span><span class="b">${esc(j.type)}</span>
+        ${d <= 7 ? '<span class="b new">New</span>' : ""}
+        ${j.notes ? `<span class="b warn">${esc(j.notes)}</span>` : ""}
+      </div>
+      <div class="actions"><a class="apply" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Apply ↗</a>
+        <select data-url="${esc(j.url)}">${opts}</select></div>
+    </div>`;
+  }).join("");
+  document.getElementById("list").innerHTML = out || '<div class="empty">No roles match. Try another filter.</div>';
+  document.getElementById("more").hidden = list.length <= shown;
+  const all = jobs.filter(j => DONE.has(statusOf(j.url)) && statusOf(j.url) !== "Skipped").length;
+  document.getElementById("sApplied").textContent = all;
+}
+
+document.getElementById("list").addEventListener("change", e => {
+  const url = e.target.dataset.url; if (!url) return;
+  local[url] = { status: e.target.value, date: new Date().toISOString().slice(0,10) };
+  saveLocal(); render();
+});
+["q","type","fit","sort"].forEach(id => document.getElementById(id).addEventListener("input", () => { shown = PAGE; render(); }));
+document.getElementById("more").onclick = () => { shown += PAGE; render(); };
+
+const chipsEl = document.getElementById("chips");
+chipsEl.innerHTML = CHIPS.map(([k,l]) => `<button class="chip${k===chip?" on":""}" data-k="${k}">${l}</button>`).join("");
+chipsEl.addEventListener("click", e => {
+  const k = e.target.dataset.k; if (!k) return;
+  chip = k; shown = PAGE;
+  chipsEl.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c.dataset.k === k));
+  render();
+});
+
+const io = document.getElementById("io");
+document.getElementById("exportBtn").onclick = async () => {
+  const merged = {};
+  Object.entries(repoStatus).forEach(([u,v]) => merged[u] = v);
+  Object.entries(local).forEach(([u,v]) => merged[u] = v);
+  const applied = Object.entries(merged).filter(([,v]) => v.status !== "Not started")
+    .map(([url,v]) => ({ url, status: v.status, date: v.date || "" }));
+  const text = JSON.stringify({ applied }, null, 2);
+  io.style.display = "block"; io.value = text;
+  try { await navigator.clipboard.writeText(text); alert("Copied. Paste it on your other device, or into docs/data/applied.json on GitHub."); } catch(e) {}
+};
+document.getElementById("importBtn").onclick = () => {
+  if (io.style.display !== "block" || !io.value.trim()) { io.style.display = "block"; io.focus(); return; }
+  try {
+    const data = JSON.parse(io.value);
+    (data.applied || []).forEach(a => { if (a.url) local[a.url] = { status: a.status || "Applied", date: a.date || "" }; });
+    saveLocal(); io.value = ""; io.style.display = "none"; render();
+  } catch(e) { io.value = "That didn't look right. Paste the exact text from Copy my progress."; }
+};
+
+local = loadLocal();
+Promise.all([
+  fetch("data/jobs.json", {cache:"no-store"}).then(r => r.json()),
+  fetch("data/applied.json", {cache:"no-store"}).then(r => r.ok ? r.json() : {applied:[]}).catch(() => ({applied:[]}))
+]).then(([j, a]) => {
+  jobs = j.jobs || [];
+  (a.applied || []).forEach(x => repoStatus[x.url] = { status: x.status, date: x.date });
+  document.getElementById("updated").textContent = `${j.count} roles · updated ${j.updated}`;
+  document.getElementById("sNew").textContent = jobs.filter(x => daysAgo(x.posted) <= 7).length;
+  render();
+}).catch(() => { document.getElementById("updated").textContent = "Couldn't load the job list."; });
+</script>
+</body>
+</html>
