@@ -2,104 +2,280 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Summer 2027 Internships</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1630">
+<title>Mohammad's Internship Hunt · Summer 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #f6f7f9; --card: #fff; --ink: #1c1f24; --muted: #667085; --line: #e4e7ec;
-    --accent: #2f5bea; --accent-soft: #e8eefe; --good: #12805c; --good-soft: #e3f5ee;
-    --warn: #a15c07; --warn-soft: #fdf1dc; --hw: #6b3fd1; --hw-soft: #efe9fc;
+    color-scheme: light;
+    --bg: #f4f5fb; --surface: #ffffff; --surface-2: #f7f8fc; --ink: #141a2e; --ink-2: #5b6478; --ink-3: #8a93a6;
+    --line: #e5e8f1; --accent: #3b5bfd; --accent-ink: #fff; --accent-soft: #eaefff;
+    --hero-1: #1a2459; --hero-2: #3b5bfd; --hero-3: #7b5cff;
+    --s1: #257de0; --s2: #f47230; --s3: #00b894;          /* Software, Hardware, AI/ML (fixed order) */
+    --seq: #338ced; --seq-soft: #cce3fd;
+    --good: #0f8a5f; --good-soft: #e2f6ee; --warn: #a65b00; --warn-soft: #fff1dc; --hw: #6a4ce2; --hw-soft: #efebff;
+    --shadow: 0 1px 2px rgba(20,26,46,.04), 0 8px 24px rgba(20,26,46,.06);
+    --radius: 18px;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg:#111317; --card:#1a1d23; --ink:#e7e9ee; --muted:#98a2b3; --line:#2a2f37;
-      --accent:#7c9bff; --accent-soft:#1f2a4a; --good:#4cc99a; --good-soft:#163328;
-      --warn:#f0b14a; --warn-soft:#3a2c12; --hw:#b49cff; --hw-soft:#2a2142; }
+    :root {
+      color-scheme: dark;
+      --bg: #0c1020; --surface: #151a2e; --surface-2: #1b2138; --ink: #eef0f7; --ink-2: #a4acc2; --ink-3: #727b93;
+      --line: #262d48; --accent: #7d95ff; --accent-ink: #0c1020; --accent-soft: #1f2850;
+      --s1: #338ced; --s2: #e76624; --s3: #00a888; --seq: #338ced; --seq-soft: #1b3a66;
+      --good: #4cd39f; --good-soft: #12342a; --warn: #f2b34d; --warn-soft: #3a2b10; --hw: #a995ff; --hw-soft: #2a2350;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+    }
   }
-  * { box-sizing: border-box; }
-  body { margin:0; font:15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); }
-  header { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line); padding:12px 14px 10px; }
-  .wrap { max-width:880px; margin:0 auto; }
-  h1 { font-size:19px; margin:0 0 2px; }
-  .sub { color:var(--muted); font-size:13px; }
-  .stats { display:flex; gap:14px; margin:8px 0; font-size:13px; color:var(--muted); flex-wrap:wrap; }
-  .stats b { color:var(--ink); font-size:15px; }
-  input[type=search], select { font:inherit; color:var(--ink); background:var(--card); border:1px solid var(--line); border-radius:10px; padding:9px 11px; }
-  input[type=search] { width:100%; }
-  .row { display:flex; gap:8px; margin-top:8px; }
-  .row select { flex:1; min-width:0; }
-  .chips { display:flex; gap:6px; overflow-x:auto; padding:8px 0 2px; scrollbar-width:none; }
-  .chip { flex:none; border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; padding:6px 12px; font:inherit; font-size:13px; cursor:pointer; }
-  .chip.on { background:var(--accent); border-color:var(--accent); color:#fff; }
-  main { padding:12px 14px 40px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin-bottom:10px; }
-  .card.done { opacity:.6; }
-  .top { display:flex; justify-content:space-between; gap:10px; align-items:flex-start; }
-  .co { font-weight:650; }
-  .role { margin:2px 0 6px; }
-  .meta { color:var(--muted); font-size:13px; }
-  .badges { display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; }
-  .b { font-size:12px; border-radius:6px; padding:2px 7px; background:var(--accent-soft); color:var(--accent); }
-  .b.high { background:var(--good-soft); color:var(--good); }
-  .b.hw { background:var(--hw-soft); color:var(--hw); }
-  .b.warn { background:var(--warn-soft); color:var(--warn); }
-  .b.new { background:var(--warn-soft); color:var(--warn); }
-  .actions { display:flex; gap:8px; margin-top:10px; align-items:center; }
-  .apply { text-decoration:none; background:var(--accent); color:#fff; border-radius:10px; padding:8px 14px; font-weight:600; font-size:14px; white-space:nowrap; }
-  .actions select { flex:1; min-width:0; padding:7px 9px; font-size:14px; }
-  .more { display:block; width:100%; padding:12px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--ink); font:inherit; cursor:pointer; }
-  .empty { text-align:center; color:var(--muted); padding:40px 0; }
-  footer { border-top:1px solid var(--line); padding:16px 14px 40px; color:var(--muted); font-size:13px; }
-  footer button { font:inherit; font-size:13px; padding:7px 11px; border-radius:9px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; margin:4px 6px 0 0; }
-  textarea { width:100%; min-height:90px; margin-top:8px; font:12px monospace; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:8px; display:none; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+
+  /* Hero */
+  .hero { background: radial-gradient(120% 140% at 0% 0%, var(--hero-3) 0%, transparent 55%), linear-gradient(135deg, var(--hero-1), var(--hero-2)); color: #fff; padding: 22px 0 64px; position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; right: -80px; top: -60px; width: 260px; height: 260px; border-radius: 50%; background: rgba(255,255,255,.07); }
+  .hero .hi { font-size: 13px; opacity: .8; letter-spacing: .02em; }
+  .hero h1 { font-size: clamp(24px, 6vw, 34px); line-height: 1.15; margin: 6px 0 6px; font-weight: 800; letter-spacing: -.02em; }
+  .hero p { margin: 0; opacity: .85; font-size: 14px; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: -44px; position: relative; z-index: 2; }
+  .kpi { background: var(--surface); border-radius: 16px; padding: 14px 14px 12px; box-shadow: var(--shadow); }
+  .kpi .v { font-size: 26px; font-weight: 800; letter-spacing: -.02em; }
+  .kpi .l { font-size: 12px; color: var(--ink-2); font-weight: 600; }
+  @media (max-width: 640px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
+
+  /* Tabs */
+  .tabs { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 12px 0 10px; margin-top: 8px; }
+  .seg { display: flex; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 4px; gap: 4px; }
+  .seg button { flex: 1; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-weight: 700; font-size: 14px; padding: 9px 6px; border-radius: 10px; cursor: pointer; }
+  .seg button.on { background: var(--accent); color: var(--accent-ink); }
+  .panel { display: none; padding-bottom: 60px; }
+  .panel.on { display: block; animation: fade .25s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+  /* Filters */
+  .search { width: 100%; font: inherit; font-size: 15px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; outline: none; }
+  .search:focus { border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0 4px; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip { flex: none; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 7px 13px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .chip.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .selects { display: flex; gap: 8px; margin: 8px 0 12px; }
+  .selects select { flex: 1; min-width: 0; font: inherit; font-size: 14px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 9px 10px; }
+  .count { font-size: 13px; color: var(--ink-2); margin: 2px 2px 10px; }
+
+  /* Job cards */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 15px; display: flex; flex-direction: column; gap: 6px; box-shadow: var(--shadow); transition: transform .15s ease; }
+  .card:hover { transform: translateY(-2px); }
+  .card.done { opacity: .62; }
+  .head { display: flex; gap: 10px; align-items: center; }
+  .logo { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; font-weight: 800; color: #fff; flex: none; font-size: 15px; }
+  .co { font-weight: 700; font-size: 14px; }
+  .meta { color: var(--ink-2); font-size: 12.5px; }
+  .role { font-weight: 600; font-size: 15px; line-height: 1.35; }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+  .b { font-size: 11.5px; font-weight: 700; border-radius: 7px; padding: 3px 8px; background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line); }
+  .b.high { background: var(--good-soft); color: var(--good); border-color: transparent; }
+  .b.hw { background: var(--hw-soft); color: var(--hw); border-color: transparent; }
+  .b.warn { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
+  .b.new { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+  .b .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 5px; vertical-align: 1px; }
+  .actions { display: flex; gap: 8px; margin-top: 6px; }
+  .apply { text-decoration: none; background: var(--accent); color: var(--accent-ink); border-radius: 11px; padding: 9px 15px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+  .actions select { flex: 1; min-width: 0; font: inherit; font-size: 13.5px; font-weight: 600; color: var(--ink); background: var(--surface-2); border: 1px solid var(--line); border-radius: 11px; padding: 8px 9px; }
+  .more { display: block; width: 100%; margin-top: 14px; padding: 13px; border-radius: 14px; border: 1px dashed var(--line); background: transparent; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
+  .empty { text-align: center; color: var(--ink-2); padding: 50px 0; }
+
+  /* Stats */
+  .sgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .sgrid .wide { grid-column: 1 / -1; }
+  @media (max-width: 720px) { .sgrid { grid-template-columns: 1fr; } }
+  .box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
+  .box h3 { margin: 0; font-size: 15px; }
+  .box .sub { color: var(--ink-2); font-size: 12.5px; margin: 2px 0 12px; }
+  .hbar { display: grid; grid-template-columns: minmax(90px, 34%) 1fr auto; align-items: center; gap: 10px; font-size: 13px; padding: 5px 0; border-radius: 8px; }
+  .hbar .name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--ink); }
+  .hbar .track { height: 14px; }
+  .hbar .fill { height: 14px; border-radius: 0 4px 4px 0; min-width: 3px; }
+  .hbar .val { font-variant-numeric: tabular-nums; font-weight: 700; min-width: 30px; text-align: right; }
+  .hbar:hover { background: var(--surface-2); }
+  .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12.5px; color: var(--ink-2); margin-bottom: 8px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  svg text { fill: var(--ink-3); font-size: 11px; font-family: inherit; }
+  .tip { position: fixed; pointer-events: none; z-index: 50; background: var(--ink); color: var(--bg); font-size: 12.5px; font-weight: 600; padding: 7px 10px; border-radius: 9px; opacity: 0; transition: opacity .1s; white-space: nowrap; }
+  .bignum { font-size: 34px; font-weight: 800; letter-spacing: -.02em; }
+  .muted { color: var(--ink-2); font-size: 13px; }
+  details.tbl { margin-top: 10px; font-size: 12.5px; color: var(--ink-2); }
+  details.tbl table { width: 100%; border-collapse: collapse; margin-top: 6px; }
+  details.tbl td, details.tbl th { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--line); }
+
+  /* Vault */
+  .lock { max-width: 360px; margin: 30px auto; text-align: center; }
+  .lock .icon { font-size: 40px; }
+  .pins { display: flex; gap: 10px; justify-content: center; margin: 18px 0 10px; }
+  .pins input { width: 54px; height: 62px; text-align: center; font: inherit; font-size: 26px; font-weight: 800; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); outline: none; }
+  .pins input:focus { border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+  .shake { animation: shake .35s; }
+  @keyframes shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+  .vsec { margin-bottom: 14px; }
+  .vsec h3 { margin: 0 0 10px; font-size: 16px; }
+  .kv { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .kv:last-child { border-bottom: 0; }
+  .kv .k { color: var(--ink-2); font-size: 13px; }
+  .kv .val { font-weight: 600; font-size: 14px; text-align: right; }
+  .copy { flex: none; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); border-radius: 9px; padding: 6px 10px; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+  .copy.ok { background: var(--good-soft); color: var(--good); border-color: transparent; }
+  .blk { border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin-bottom: 10px; background: var(--surface-2); }
+  .blk .lab { font-weight: 700; font-size: 13px; margin-bottom: 6px; display: flex; justify-content: space-between; gap: 10px; align-items: start; }
+  .blk pre { white-space: pre-wrap; margin: 0; font: inherit; font-size: 13.5px; color: var(--ink); }
+  .note { font-size: 12.5px; color: var(--ink-2); margin-top: 8px; }
+  footer { color: var(--ink-3); font-size: 12px; text-align: center; padding: 10px 16px 40px; }
+  footer button { font: inherit; font-size: 12px; padding: 6px 10px; border-radius: 9px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; margin: 4px; }
+  textarea { width: 100%; max-width: 560px; min-height: 90px; margin-top: 8px; font: 12px monospace; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 8px; display: none; }
 </style>
 </head>
 <body>
-<header>
+<section class="hero">
   <div class="wrap">
-    <h1>Summer 2027 Internships</h1>
-    <div class="sub" id="updated">Loading…</div>
-    <div class="stats"><span><b id="sShown">0</b> shown</span><span><b id="sNew">0</b> new this week</span><span><b id="sApplied">0</b> applied</span></div>
-    <input type="search" id="q" placeholder="Search company, role or city (e.g. Austin, NVIDIA, embedded)">
+    <div class="hi">Sardar Mohammad Khan · MS Computer Science, Texas State</div>
+    <h1>Summer 2027 Internship Hunt 🚀</h1>
+    <p id="updated">Loading the latest roles…</p>
+  </div>
+</section>
+<div class="wrap">
+  <div class="kpis">
+    <div class="kpi"><div class="v" id="kTotal">–</div><div class="l">Open roles tracked</div></div>
+    <div class="kpi"><div class="v" id="kNew">–</div><div class="l">New this week</div></div>
+    <div class="kpi"><div class="v" id="kApplied">–</div><div class="l">Applications sent</div></div>
+    <div class="kpi"><div class="v" id="kInterviews">–</div><div class="l">Interviews & offers</div></div>
+  </div>
+
+  <nav class="tabs"><div class="seg">
+    <button data-tab="jobs" class="on">Jobs</button><button data-tab="stats">Stats</button><button data-tab="vault">🔒 Protected</button>
+  </div></nav>
+
+  <!-- JOBS -->
+  <section class="panel on" id="p-jobs">
+    <input class="search" id="q" type="search" placeholder="Search company, role or city…">
     <div class="chips" id="chips"></div>
-    <div class="row">
+    <div class="selects">
       <select id="type"><option value="">All types</option><option>Hardware</option><option>Software</option><option>AI/ML</option></select>
       <select id="fit"><option value="">Any fit</option><option value="High">High fit</option><option value="HM">High + Medium</option></select>
       <select id="sort"><option value="fit">Best fit</option><option value="new">Newest</option><option value="co">Company A–Z</option></select>
     </div>
-  </div>
-</header>
-<main class="wrap"><div id="list"></div><button class="more" id="more" hidden>Show more</button></main>
-<footer class="wrap">
-  <div>Your Applied status is saved in this browser. To move it to another phone or computer, copy it here and paste it there (or into <code>docs/data/applied.json</code> on GitHub so every device sees it).</div>
-  <button id="exportBtn">Copy my progress</button><button id="importBtn">Paste progress</button>
+    <div class="count" id="count"></div>
+    <div class="grid" id="list"></div>
+    <button class="more" id="more" hidden>Show more</button>
+  </section>
+
+  <!-- STATS -->
+  <section class="panel" id="p-stats">
+    <div class="sgrid">
+      <div class="box wide">
+        <h3>New internships posted each week</h3>
+        <div class="sub">Open roles, by the week they were posted (last 12 weeks)</div>
+        <div id="cWeeks"></div>
+      </div>
+      <div class="box">
+        <h3>Your pipeline</h3>
+        <div class="sub">Where your applications stand</div>
+        <div id="cFunnel"></div>
+      </div>
+      <div class="box">
+        <h3>Average timing</h3>
+        <div class="sub">How fresh roles are, and how fast you apply</div>
+        <div id="cTiming"></div>
+      </div>
+      <div class="box">
+        <h3>Roles by type</h3>
+        <div class="sub">Share of open roles</div>
+        <div id="cTypes"></div>
+      </div>
+      <div class="box">
+        <h3>Average age of open roles</h3>
+        <div class="sub">Days since posting, by type</div>
+        <div id="cAge"></div>
+      </div>
+      <div class="box">
+        <h3>Top states</h3>
+        <div class="sub">Open roles by U.S. state</div>
+        <div id="cStates"></div>
+      </div>
+      <div class="box">
+        <h3>Top hiring companies</h3>
+        <div class="sub">Most open roles right now</div>
+        <div id="cCos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VAULT -->
+  <section class="panel" id="p-vault">
+    <div class="lock" id="lock">
+      <div class="icon">🔒</div>
+      <h3 style="margin:8px 0 2px">Application cheat sheet</h3>
+      <div class="muted">Enter the 4-digit PIN to unlock</div>
+      <div class="pins" id="pins"><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"></div>
+      <div class="muted" id="lockMsg">&nbsp;</div>
+    </div>
+    <div id="vault" hidden></div>
+  </section>
+</div>
+
+<footer>
+  Your statuses are saved in this browser. <button id="exportBtn">Copy my progress</button><button id="importBtn">Paste progress</button><br>
   <textarea id="io" placeholder="Paste progress here, then press Paste progress again"></textarea>
-  <div style="margin-top:10px">Data: SimplifyJobs / Pitt CSC Summer 2027 list, refreshed daily. Filtered for U.S., Master's-eligible, no citizenship-only roles.</div>
+  <div style="margin-top:8px">Roles from the SimplifyJobs / Pitt CSC Summer 2027 list, refreshed daily · U.S., Master's-eligible, no citizenship-only roles</div>
 </footer>
+<div class="tip" id="tip"></div>
+
 <script>
 const STATUSES = ["Not started","Applied","Online assessment","Interview","Offer","Rejected","Skipped"];
-const DONE = new Set(["Applied","Online assessment","Interview","Offer","Rejected","Skipped"]);
-const CHIPS = [
-  ["all","All"],["hw","🔧 Hardware picks"],["austin","Austin"],["texas","Texas"],["remote","Remote"],
-  ["boston","Boston"],["bay","Bay Area"],["seattle","Seattle"],["new","New (7 days)"],["todo","Not applied"],["applied","Applied"]
-];
-const PAGE = 60;
-let jobs = [], repoStatus = {}, local = {}, chip = "all", shown = PAGE;
-
-function loadLocal(){ try { return JSON.parse(localStorage.getItem("tracker-status") || "{}"); } catch(e){ return {}; } }
-function saveLocal(){ try { localStorage.setItem("tracker-status", JSON.stringify(local)); } catch(e){} }
-function statusOf(url){ return (local[url] && local[url].status) || (repoStatus[url] && repoStatus[url].status) || "Not started"; }
-function daysAgo(iso){ return Math.floor((Date.now() - new Date(iso + "T12:00:00").getTime()) / 864e5); }
-function esc(s){ return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
-function safeUrl(u){ return /^https?:\/\//i.test(u) ? u : "#"; }
-
+const SENT = new Set(["Applied","Online assessment","Interview","Offer","Rejected"]);
+const DONE = new Set([...SENT, "Skipped"]);
+const TYPE_COLOR = { "Software": "var(--s1)", "Hardware": "var(--s2)", "AI/ML": "var(--s3)" };
+const LOGO_COLORS = ["#3b5bfd","#7b5cff","#0f8a5f","#e0613a","#1d8fb8","#c2410c","#9333ea","#0e7490"];
+const CHIPS = [["all","All"],["hw","🔧 Hardware picks"],["austin","Austin"],["texas","Texas"],["remote","Remote"],["boston","Boston"],["bay","Bay Area"],["seattle","Seattle"],["new","✨ New (7 days)"],["todo","Not applied"],["applied","Applied"]];
 const LOC = {
   austin: /austin|cedar park|round rock|san marcos/i,
-  texas: /, tx\b|texas|austin|dallas|houston|san antonio|irving|frisco|plano|cedar park|mckinney/i,
-  remote: /remote/i, boston: /boston|cambridge, ma|waltham|needham|andover|woburn|burlington, ma/i,
-  bay: /san francisco|\bsf\b|san jose|santa clara|sunnyvale|palo alto|mountain view|menlo park|cupertino|milpitas|san mateo|redwood|fremont|newark, ca|oakland|emeryville/i,
+  texas: /, tx\b|texas|austin|dallas|houston|san antonio|irving|frisco|plano|cedar park|mckinney|fort worth/i,
+  remote: /remote/i, boston: /boston|cambridge, ma|waltham|needham|andover|woburn|burlington, ma|lexington, ma/i,
+  bay: /san francisco|\bsf\b|san jose|santa clara|sunnyvale|palo alto|mountain view|menlo park|cupertino|milpitas|san mateo|redwood|fremont|newark, ca|oakland|emeryville|south sf/i,
   seattle: /seattle|bellevue|redmond|kirkland/i
 };
+const STATES = {AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"D.C.",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"};
+const CITY_STATE = [[/\bsf\b|san francisco|south sf|san jose|santa clara|sunnyvale|palo alto|mountain view|cupertino|milpitas|san mateo|redwood|\bla\b|los angeles|san diego|irvine|playa vista/i,"CA"],[/nyc|new york/i,"NY"],[/seattle|bellevue|redmond/i,"WA"],[/boston/i,"MA"],[/austin|dallas|houston/i,"TX"]];
+const PAGE = 48;
+let jobs = [], repoStatus = {}, local = {}, chip = "all", shown = PAGE;
 
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u) ? u : "#";
+function loadLocal(){ try { return JSON.parse(localStorage.getItem("tracker-status") || "{}"); } catch(e){ return {}; } }
+function saveLocal(){ try { localStorage.setItem("tracker-status", JSON.stringify(local)); } catch(e){} }
+const entry = url => local[url] || repoStatus[url] || null;
+const statusOf = url => (entry(url) && entry(url).status) || "Not started";
+const day = iso => new Date(iso + "T12:00:00");
+const daysAgo = iso => Math.max(0, Math.floor((Date.now() - day(iso)) / 864e5));
+function logoColor(name){ let h = 0; for (const c of name) h = (h * 31 + c.charCodeAt(0)) >>> 0; return LOGO_COLORS[h % LOGO_COLORS.length]; }
+function stateOf(loc){
+  const m = loc.match(/,\s*([A-Z]{2})\b/); if (m && STATES[m[1]]) return m[1];
+  for (const [re, st] of CITY_STATE) if (re.test(loc)) return st;
+  return null;
+}
+
+/* ---------- tabs ---------- */
+document.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".seg button").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll(".panel").forEach(p => p.classList.toggle("on", p.id === "p-" + b.dataset.tab));
+  if (b.dataset.tab === "stats") renderStats();
+  if (b.dataset.tab === "vault" && !$("lock").hidden) pins[0].focus();
+});
+
+/* ---------- jobs ---------- */
 function matches(j){
   const st = statusOf(j.url), loc = j.locations.join("; ");
   if (chip === "hw" && !j.hardwarePick) return false;
@@ -107,82 +283,197 @@ function matches(j){
   if (chip === "new" && daysAgo(j.posted) > 7) return false;
   if (chip === "todo" && DONE.has(st)) return false;
   if (chip === "applied" && !DONE.has(st)) return false;
-  const t = document.getElementById("type").value; if (t && j.type !== t) return false;
-  const f = document.getElementById("fit").value;
-  if (f === "High" && j.fit !== "High") return false;
-  if (f === "HM" && j.fit === "Low") return false;
-  const q = document.getElementById("q").value.trim().toLowerCase();
-  if (q && !(j.company + " " + j.role + " " + loc + " " + j.type).toLowerCase().includes(q)) return false;
-  return true;
+  const t = $("type").value; if (t && j.type !== t) return false;
+  const f = $("fit").value; if (f === "High" && j.fit !== "High") return false; if (f === "HM" && j.fit === "Low") return false;
+  const q = $("q").value.trim().toLowerCase();
+  return !q || (j.company + " " + j.role + " " + loc + " " + j.type).toLowerCase().includes(q);
 }
-
-function render(){
-  const sort = document.getElementById("sort").value;
-  let list = jobs.filter(matches);
+function renderJobs(){
+  const sort = $("sort").value;
+  const list = jobs.filter(matches);
   if (sort === "new") list.sort((a,b) => b.posted.localeCompare(a.posted));
   else if (sort === "co") list.sort((a,b) => a.company.localeCompare(b.company));
   else list.sort((a,b) => (b.hardwarePick - a.hardwarePick) || (b.score - a.score) || b.posted.localeCompare(a.posted));
-  document.getElementById("sShown").textContent = list.length;
-  const out = list.slice(0, shown).map(j => {
+  $("count").textContent = `${list.length} role${list.length === 1 ? "" : "s"}`;
+  $("list").innerHTML = list.slice(0, shown).map(j => {
     const st = statusOf(j.url), d = daysAgo(j.posted);
-    const loc = j.locations.slice(0,3).join(" · ") + (j.locations.length > 3 ? " +" + (j.locations.length-3) : "");
-    const opts = STATUSES.map(s => `<option${s===st?" selected":""}>${s}</option>`).join("");
-    return `<div class="card${DONE.has(st)?" done":""}">
-      <div class="top"><div><div class="co">${esc(j.company)}</div><div class="role">${esc(j.role)}</div></div></div>
-      <div class="meta">${esc(loc)} · posted ${d <= 0 ? "today" : d + "d ago"}</div>
+    const loc = j.locations.slice(0,2).join(" · ") + (j.locations.length > 2 ? ` +${j.locations.length-2}` : "");
+    return `<article class="card${DONE.has(st) ? " done" : ""}">
+      <div class="head"><div class="logo" style="background:${logoColor(j.company)}">${esc(j.company.trim()[0] || "?")}</div>
+        <div><div class="co">${esc(j.company)}</div><div class="meta">${esc(loc)} · ${d === 0 ? "today" : d + "d ago"}</div></div></div>
+      <div class="role">${esc(j.role)}</div>
       <div class="badges">
         ${j.hardwarePick ? '<span class="b hw">🔧 Hardware pick</span>' : ""}
-        <span class="b${j.fit==="High"?" high":""}">${j.fit} fit</span><span class="b">${esc(j.type)}</span>
-        ${d <= 7 ? '<span class="b new">New</span>' : ""}
-        ${j.notes ? `<span class="b warn">${esc(j.notes)}</span>` : ""}
+        <span class="b${j.fit === "High" ? " high" : ""}">${j.fit} fit</span>
+        <span class="b"><span class="dot" style="background:${TYPE_COLOR[j.type]}"></span>${esc(j.type)}</span>
+        ${d <= 7 ? '<span class="b new">✨ New</span>' : ""}
+        ${j.notes ? `<span class="b warn">⚠ ${esc(j.notes)}</span>` : ""}
       </div>
       <div class="actions"><a class="apply" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Apply ↗</a>
-        <select data-url="${esc(j.url)}">${opts}</select></div>
-    </div>`;
-  }).join("");
-  document.getElementById("list").innerHTML = out || '<div class="empty">No roles match. Try another filter.</div>';
-  document.getElementById("more").hidden = list.length <= shown;
-  const all = jobs.filter(j => DONE.has(statusOf(j.url)) && statusOf(j.url) !== "Skipped").length;
-  document.getElementById("sApplied").textContent = all;
+        <select data-url="${esc(j.url)}" aria-label="Status">${STATUSES.map(s => `<option${s === st ? " selected" : ""}>${s}</option>`).join("")}</select></div>
+    </article>`;
+  }).join("") || '<div class="empty">No roles match. Try another filter.</div>';
+  $("more").hidden = list.length <= shown;
+}
+$("list").addEventListener("change", e => {
+  const url = e.target.dataset.url; if (!url) return;
+  const prev = entry(url);
+  local[url] = { status: e.target.value, date: (prev && prev.date && SENT.has(prev.status)) ? prev.date : new Date().toISOString().slice(0,10) };
+  saveLocal(); renderJobs(); renderKpis();
+});
+["q","type","fit","sort"].forEach(id => $(id).addEventListener("input", () => { shown = PAGE; renderJobs(); }));
+$("more").onclick = () => { shown += PAGE; renderJobs(); };
+$("chips").innerHTML = CHIPS.map(([k,l]) => `<button class="chip${k === chip ? " on" : ""}" data-k="${k}">${l}</button>`).join("");
+$("chips").addEventListener("click", e => {
+  const k = e.target.dataset.k; if (!k) return; chip = k; shown = PAGE;
+  document.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c.dataset.k === k)); renderJobs();
+});
+
+/* ---------- KPIs ---------- */
+function myApps(){
+  const all = {}; Object.assign(all, repoStatus, local);
+  return Object.entries(all).filter(([,v]) => v && SENT.has(v.status)).map(([url,v]) => ({ url, ...v }));
+}
+function renderKpis(){
+  const apps = myApps();
+  $("kTotal").textContent = jobs.length.toLocaleString();
+  $("kNew").textContent = jobs.filter(j => daysAgo(j.posted) <= 7).length;
+  $("kApplied").textContent = apps.length;
+  $("kInterviews").textContent = apps.filter(a => a.status === "Interview" || a.status === "Offer").length;
 }
 
-document.getElementById("list").addEventListener("change", e => {
-  const url = e.target.dataset.url; if (!url) return;
-  local[url] = { status: e.target.value, date: new Date().toISOString().slice(0,10) };
-  saveLocal(); render();
-});
-["q","type","fit","sort"].forEach(id => document.getElementById(id).addEventListener("input", () => { shown = PAGE; render(); }));
-document.getElementById("more").onclick = () => { shown += PAGE; render(); };
+/* ---------- charts ---------- */
+const tip = $("tip");
+function bindTips(root){
+  root.querySelectorAll("[data-tip]").forEach(el => {
+    const show = e => { tip.textContent = el.dataset.tip; tip.style.opacity = 1; const p = e.touches ? e.touches[0] : e; tip.style.left = Math.min(p.clientX + 12, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = (p.clientY - 36) + "px"; };
+    el.addEventListener("mousemove", show); el.addEventListener("touchstart", show, {passive:true});
+    el.addEventListener("mouseleave", () => tip.style.opacity = 0);
+  });
+}
+document.addEventListener("touchstart", e => { if (!e.target.closest("[data-tip]")) tip.style.opacity = 0; }, {passive:true});
 
-const chipsEl = document.getElementById("chips");
-chipsEl.innerHTML = CHIPS.map(([k,l]) => `<button class="chip${k===chip?" on":""}" data-k="${k}">${l}</button>`).join("");
-chipsEl.addEventListener("click", e => {
-  const k = e.target.dataset.k; if (!k) return;
-  chip = k; shown = PAGE;
-  chipsEl.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c.dataset.k === k));
-  render();
-});
+function hbars(el, rows, color, unit = "", table = true){
+  const max = Math.max(1, ...rows.map(r => r[1]));
+  el.innerHTML = rows.map(([n,v,c]) => `<div class="hbar" data-tip="${esc(n)}: ${v}${unit}">
+      <div class="name">${esc(n)}</div><div class="track"><div class="fill" style="width:${(v/max*100).toFixed(1)}%;background:${c || color}"></div></div><div class="val">${v}${unit}</div></div>`).join("")
+    + (table ? "" : "");
+  bindTips(el);
+}
+function weeksChart(){
+  const el = $("cWeeks"), N = 12, now = new Date(); now.setHours(12,0,0,0);
+  const start = new Date(now); start.setDate(start.getDate() - start.getDay() - 7 * (N - 1)); // Sundays
+  const buckets = Array.from({length:N}, (_,i) => { const d = new Date(start); d.setDate(d.getDate() + 7*i); return { d, n: 0 }; });
+  jobs.forEach(j => { const i = Math.floor((day(j.posted) - start) / (7*864e5)); if (i >= 0 && i < N) buckets[i].n++; });
+  const W = Math.max(300, el.clientWidth || 640), H = 210, padL = 34, padB = 26, padT = 18, max = Math.max(4, ...buckets.map(b => b.n));
+  const nice = Math.ceil(max / 4 / 5) * 5 || 1, top = nice * 4, bw = (W - padL) / N, barW = Math.min(30, bw - 10);
+  const y = v => padT + (H - padT - padB) * (1 - v / top);
+  const fmt = d => d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  let g = "";
+  for (let k = 0; k <= 4; k++) { const v = nice * k; g += `<line x1="${padL}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" ${k ? 'stroke-dasharray="2 4"' : ""}/><text x="${padL - 8}" y="${y(v) + 4}" text-anchor="end">${v}</text>`; }
+  buckets.forEach((b, i) => {
+    const x = padL + i * bw + (bw - barW) / 2, h = (H - padT - padB) * b.n / top, last = i === N - 1;
+    g += `<g data-tip="Week of ${fmt(b.d)}: ${b.n} roles"><rect x="${padL + i*bw}" y="${padT}" width="${bw}" height="${H - padT - padB}" fill="transparent"/>
+      <path d="M${x},${y(0)} V${y(0) - h + 4} q0,-4 4,-4 h${barW - 8} q4,0 4,4 V${y(0)} Z" fill="${last ? "var(--s2)" : "var(--seq)"}" ${b.n ? "" : 'opacity="0"'}/></g>`;
+    if (i % (W < 500 ? 3 : 2) === (W < 500 ? 2 : 1)) g += `<text x="${x + barW/2}" y="${H - 8}" text-anchor="middle">${fmt(b.d)}</text>`;
+    if (last && b.n) g += `<text x="${x + barW/2}" y="${y(b.n) - 6}" text-anchor="middle" style="fill:var(--ink);font-weight:700">${b.n}</text>`;
+  });
+  el.innerHTML = `<div class="legend"><span><i style="background:var(--seq)"></i>Earlier weeks</span><span><i style="background:var(--s2)"></i>This week so far</span></div>
+    <svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="display:block;max-width:100%" role="img" aria-label="New internships per week">${g}</svg>
+    <details class="tbl"><summary>Show as table</summary><table><tr><th>Week of</th><th>Roles</th></tr>${buckets.map(b => `<tr><td>${fmt(b.d)}</td><td>${b.n}</td></tr>`).join("")}</table></details>`;
+  bindTips(el);
+}
+function renderStats(){
+  if (!jobs.length) return;
+  weeksChart();
+  // types
+  const types = ["Software","Hardware","AI/ML"].map(t => [t, jobs.filter(j => j.type === t).length, TYPE_COLOR[t]]);
+  hbars($("cTypes"), types, null);
+  // avg age by type
+  const avg = a => a.length ? Math.round(a.reduce((s,x) => s + x, 0) / a.length) : 0;
+  hbars($("cAge"), ["Software","Hardware","AI/ML"].map(t => [t, avg(jobs.filter(j => j.type === t).map(j => daysAgo(j.posted))), TYPE_COLOR[t]]), null, " days");
+  // states
+  const sc = {}; jobs.forEach(j => { const s = new Set(j.locations.map(stateOf).filter(Boolean)); s.forEach(x => sc[x] = (sc[x] || 0) + 1); });
+  hbars($("cStates"), Object.entries(sc).sort((a,b) => b[1] - a[1]).slice(0, 8).map(([s,n]) => [STATES[s], n]), "var(--seq)");
+  // companies
+  const cc = {}; jobs.forEach(j => cc[j.company] = (cc[j.company] || 0) + 1);
+  hbars($("cCos"), Object.entries(cc).sort((a,b) => b[1] - a[1]).slice(0, 8), "var(--seq)");
+  // funnel (ordinal blue ramp)
+  const apps = myApps();
+  const reached = s => apps.filter(a => {
+    const order = { "Applied": 1, "Rejected": 1, "Online assessment": 2, "Interview": 3, "Offer": 4 };
+    return (order[a.status] || 0) >= s;
+  }).length;
+  const ramp = ["#84b9f3","#519ced","#257de0","#1757ac"];
+  hbars($("cFunnel"), [["Applied", reached(1), ramp[0]], ["Online assessment", reached(2), ramp[1]], ["Interview", reached(3), ramp[2]], ["Offer", reached(4), ramp[3]]], null);
+  const resp = apps.length ? Math.round(100 * reached(2) / apps.length) : 0;
+  $("cFunnel").insertAdjacentHTML("beforeend", `<div class="note">Response rate: <b>${resp}%</b> of applications reached an assessment or interview.</div>`);
+  // timing
+  const byUrl = Object.fromEntries(jobs.map(j => [j.url, j]));
+  const lags = apps.map(a => byUrl[a.url] && a.date ? Math.max(0, Math.round((day(a.date) - day(byUrl[a.url].posted)) / 864e5)) : null).filter(x => x !== null);
+  const avgAge = avg(jobs.map(j => daysAgo(j.posted)));
+  const thisWeek = apps.filter(a => a.date && daysAgo(a.date) <= 7).length;
+  $("cTiming").innerHTML = `
+    <div class="kv"><span class="k">Average age of an open role</span><span class="val">${avgAge} days</span></div>
+    <div class="kv"><span class="k">Your average time from posting to applying</span><span class="val">${lags.length ? avg(lags) + " days" : "–"}</span></div>
+    <div class="kv"><span class="k">Applications in the last 7 days</span><span class="val">${thisWeek}</span></div>
+    <div class="kv"><span class="k">Roles posted per day (last 30 days)</span><span class="val">${(jobs.filter(j => daysAgo(j.posted) <= 30).length / 30).toFixed(1)}</span></div>
+    <div class="note">Tip: roles get the most attention in their first week. Applying within 7 days of posting helps.</div>`;
+}
 
-const io = document.getElementById("io");
-document.getElementById("exportBtn").onclick = async () => {
-  const merged = {};
-  Object.entries(repoStatus).forEach(([u,v]) => merged[u] = v);
-  Object.entries(local).forEach(([u,v]) => merged[u] = v);
-  const applied = Object.entries(merged).filter(([,v]) => v.status !== "Not started")
-    .map(([url,v]) => ({ url, status: v.status, date: v.date || "" }));
-  const text = JSON.stringify({ applied }, null, 2);
-  io.style.display = "block"; io.value = text;
-  try { await navigator.clipboard.writeText(text); alert("Copied. Paste it on your other device, or into docs/data/applied.json on GitHub."); } catch(e) {}
-};
-document.getElementById("importBtn").onclick = () => {
-  if (io.style.display !== "block" || !io.value.trim()) { io.style.display = "block"; io.focus(); return; }
+/* ---------- vault ---------- */
+const pins = [...document.querySelectorAll("#pins input")];
+pins.forEach((p, i) => {
+  p.addEventListener("input", () => { p.value = p.value.replace(/\D/g, "").slice(-1); if (p.value && i < 3) pins[i+1].focus(); if (pins.every(x => x.value)) unlock(pins.map(x => x.value).join("")); });
+  p.addEventListener("keydown", e => { if (e.key === "Backspace" && !p.value && i) pins[i-1].focus(); });
+});
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function unlock(pin){
+  $("lockMsg").textContent = "Unlocking…";
   try {
-    const data = JSON.parse(io.value);
-    (data.applied || []).forEach(a => { if (a.url) local[a.url] = { status: a.status || "Applied", date: a.date || "" }; });
-    saveLocal(); io.value = ""; io.style.display = "none"; render();
+    const v = await fetch("data/vault.json", {cache:"no-store"}).then(r => r.json());
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pin), "PBKDF2", false, ["deriveKey"]);
+    const key = await crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt: b64(v.salt), iterations: v.iter }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+    const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(v.iv) }, key, b64(v.data));
+    showVault(JSON.parse(new TextDecoder().decode(plain)));
+  } catch (e) {
+    $("lockMsg").textContent = "Wrong PIN. Try again.";
+    $("pins").classList.remove("shake"); void $("pins").offsetWidth; $("pins").classList.add("shake");
+    pins.forEach(x => x.value = ""); pins[0].focus();
+  }
+}
+function showVault(data){
+  $("lock").hidden = true; const el = $("vault"); el.hidden = false;
+  let id = 0; const store = {};
+  const cp = t => { store[++id] = t; return `<button class="copy" data-c="${id}">Copy</button>`; };
+  el.innerHTML = `<div class="muted" style="margin:4px 2px 12px">Tap Copy, then paste into the application. <button class="copy" id="relock">Lock</button></div>` +
+    data.sections.map(s => `<div class="box vsec"><h3>${esc(s.title)}</h3>
+      ${(s.rows || []).map(([k,v]) => `<div class="kv"><div><div class="k">${esc(k)}</div><div class="val" style="text-align:left">${esc(v)}</div></div>${cp(v)}</div>`).join("")}
+      ${(s.blocks || []).map(b => `<div class="blk"><div class="lab"><span>${esc(b.label)}</span>${cp(b.text)}</div><pre>${esc(b.text)}</pre></div>`).join("")}
+      ${s.note ? `<div class="note">${esc(s.note)}</div>` : ""}</div>`).join("");
+  el.onclick = async e => {
+    if (e.target.id === "relock") { el.hidden = true; el.innerHTML = ""; $("lock").hidden = false; $("lockMsg").innerHTML = "&nbsp;"; pins.forEach(x => x.value = ""); return; }
+    const c = e.target.dataset.c; if (!c) return;
+    try { await navigator.clipboard.writeText(store[c]); e.target.textContent = "Copied ✓"; e.target.classList.add("ok"); setTimeout(() => { e.target.textContent = "Copy"; e.target.classList.remove("ok"); }, 1400); } catch (_) {}
+  };
+}
+
+/* ---------- progress import/export ---------- */
+const io = $("io");
+$("exportBtn").onclick = async () => {
+  const all = {}; Object.assign(all, repoStatus, local);
+  const applied = Object.entries(all).filter(([,v]) => v && v.status !== "Not started").map(([url,v]) => ({ url, status: v.status, date: v.date || "" }));
+  const text = JSON.stringify({ applied }, null, 2); io.style.display = "block"; io.value = text;
+  try { await navigator.clipboard.writeText(text); $("exportBtn").textContent = "Copied ✓"; } catch(e) {}
+};
+$("importBtn").onclick = () => {
+  if (io.style.display !== "block" || !io.value.trim()) { io.style.display = "block"; io.focus(); return; }
+  try { (JSON.parse(io.value).applied || []).forEach(a => { if (a.url) local[a.url] = { status: a.status || "Applied", date: a.date || "" }; });
+    saveLocal(); io.value = ""; io.style.display = "none"; renderJobs(); renderKpis();
   } catch(e) { io.value = "That didn't look right. Paste the exact text from Copy my progress."; }
 };
 
+/* ---------- boot ---------- */
 local = loadLocal();
 Promise.all([
   fetch("data/jobs.json", {cache:"no-store"}).then(r => r.json()),
@@ -190,10 +481,9 @@ Promise.all([
 ]).then(([j, a]) => {
   jobs = j.jobs || [];
   (a.applied || []).forEach(x => repoStatus[x.url] = { status: x.status, date: x.date });
-  document.getElementById("updated").textContent = `${j.count} roles · updated ${j.updated}`;
-  document.getElementById("sNew").textContent = jobs.filter(x => daysAgo(x.posted) <= 7).length;
-  render();
-}).catch(() => { document.getElementById("updated").textContent = "Couldn't load the job list."; });
+  $("updated").textContent = `${jobs.length.toLocaleString()} open roles · refreshed ${j.updated}`;
+  renderKpis(); renderJobs();
+}).catch(() => { $("updated").textContent = "Couldn't load the job list. Try refreshing."; });
 </script>
 </body>
 </html>
