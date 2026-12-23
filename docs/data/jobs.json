@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 19:26 UTC",
- "count": 1091,
+ "updated": "2026-12-23 19:06 UTC",
+ "count": 1084,
  "jobs": [
   {
    "company": "Amazon",
@@ -111,6 +111,20 @@
    "posted": "2026-11-30",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
    "score": 8,
+   "fit": "High",
+   "hardwarePick": true,
+   "notes": ""
+  },
+  {
+   "company": "Element Biosciences",
+   "role": "Embedded Systems Intern",
+   "type": "Hardware",
+   "locations": [
+    "San Diego, CA"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004",
+   "score": 7,
    "fit": "High",
    "hardwarePick": true,
    "notes": ""
@@ -1279,20 +1293,6 @@
    "notes": ""
   },
   {
-   "company": "Motorola Solutions",
-   "role": "Software Developer Intern",
-   "type": "Software",
-   "locations": [
-    "Utah"
-   ],
-   "posted": "2026-12-15",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Air Space Intelligence",
    "role": "Software Engineer Intern",
    "type": "Software",
@@ -2106,35 +2106,6 @@
    "notes": ""
   },
   {
-   "company": "AeroVironment",
-   "role": "Embedded Software Engineer Intern",
-   "type": "Hardware",
-   "locations": [
-    "Dayton, OH",
-    "Annapolis Junction, MD",
-    "Pottstown, PA",
-    "Albuquerque, NM",
-    "Sunrise, FL",
-    "Arlington County, Arlington, VA",
-    "Melbourne, FL",
-    "Petaluma, CA",
-    "Centreville, VA",
-    "Lawrence, KS",
-    "Minneapolis, MN",
-    "San Luis Obispo, CA",
-    "Huntsville, AL",
-    "San Diego, CA",
-    "Moorpark, CA",
-    "Simi Valley, CA"
-   ],
-   "posted": "2026-09-01",
-   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Embedded-Software-Engineering-Intern_8388",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": "Defense/gov: often requires U.S. citizenship"
-  },
-  {
    "company": "Vanguard",
    "role": "Application Development Intern",
    "type": "Software",
@@ -2215,6 +2186,92 @@
    ],
    "posted": "2026-12-22",
    "url": "https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Genentech",
+   "role": "Bioanalytical Sciences Intern - RBIO Project Management & AI Operations",
+   "type": "Software",
+   "locations": [
+    "South SF"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Waymo",
+   "role": "Machine Learning Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "TD Synnex",
+   "role": "AI Pioneer Internship",
+   "type": "AI/ML",
+   "locations": [
+    "Greenville, SC",
+    "Gilbert, AZ",
+    "Clearwater, FL"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Technical Marketing Engineer Intern - Physical AI",
+   "type": "AI/ML",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Bloom Energy",
+   "role": "System Test Engineering Software Intern",
+   "type": "Software",
+   "locations": [
+    "Fremont, CA"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Synopsys",
+   "role": "Agentic AI for Digital Implementation Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20153",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -2419,20 +2476,6 @@
    "notes": ""
   },
   {
-   "company": "Crane Co.",
-   "role": "Test Engineer Intern - Electrical Test",
-   "type": "Hardware",
-   "locations": [
-    "Burbank, CA"
-   ],
-   "posted": "2026-12-16",
-   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "CareSource",
    "role": "AI Healthcare Operations Intern",
    "type": "Software",
@@ -2441,34 +2484,6 @@
    ],
    "posted": "2026-12-16",
    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "T-Mobile",
-   "role": "AI Engineering Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Overland Park, KS"
-   ],
-   "posted": "2026-12-16",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "T-Mobile",
-   "role": "AI Product Innovation Intern",
-   "type": "Software",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "posted": "2026-12-16",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -2716,20 +2731,6 @@
    "notes": ""
   },
   {
-   "company": "Walmart",
-   "role": "Corporate Intern: APD Automation Engineer",
-   "type": "AI/ML",
-   "locations": [
-    "Bentonville, AR"
-   ],
-   "posted": "2026-12-10",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Basecamp Research",
    "role": "AI for Biology Fellow",
    "type": "AI/ML",
@@ -2969,20 +2970,6 @@
    "notes": ""
   },
   {
-   "company": "Intuitive Surgical",
-   "role": "Computer Vision Engineer Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "posted": "2026-12-07",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Seven Research",
    "role": "Machine Learning Engineer Intern",
    "type": "AI/ML",
@@ -3047,20 +3034,6 @@
    ],
    "posted": "2026-12-04",
    "url": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TerraPower",
-   "role": "AI Developer Intern - Finance",
-   "type": "Software",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "posted": "2026-12-04",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -3794,22 +3767,6 @@
    ],
    "posted": "2026-11-06",
    "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "NVIDIA",
-   "role": "Research and Engineering Intern - Agentic Systems Intelligence",
-   "type": "AI/ML",
-   "locations": [
-    "Austin, TX",
-    "Redmond, WA",
-    "Santa Clara, CA"
-   ],
-   "posted": "2026-11-05",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -6128,21 +6085,6 @@
    "notes": ""
   },
   {
-   "company": "National Life",
-   "role": "Data Science Intern - Summer 2027",
-   "type": "AI/ML",
-   "locations": [
-    "Montpelier, VT",
-    "Addison, TX"
-   ],
-   "posted": "2026-12-08",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
-   "score": 2,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Ambiq",
    "role": "Physical Design Intern",
    "type": "Hardware",
@@ -6165,34 +6107,6 @@
    ],
    "posted": "2026-12-07",
    "url": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
-   "score": 2,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Austin Sensing Company",
-   "role": "R&D Special Projects Engineer Intern",
-   "type": "Hardware",
-   "locations": [
-    "Austin, TX"
-   ],
-   "posted": "2026-12-07",
-   "url": "https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6/application?embed=true",
-   "score": 2,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Austin Sensing Company",
-   "role": "Electrical Engineer Intern",
-   "type": "Hardware",
-   "locations": [
-    "Austin, TX"
-   ],
-   "posted": "2026-12-07",
-   "url": "https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f/application?embed=true",
    "score": 2,
    "fit": "Medium",
    "hardwarePick": false,
@@ -8099,6 +8013,91 @@
    "notes": ""
   },
   {
+   "company": "Phoenix Contact",
+   "role": "Business Intelligence Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Harrisburg, PA"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "AccuWeather",
+   "role": "Forecasting Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Wichita, KS"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8509792",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "AeroVironment",
+   "role": "Software Engineer Intern",
+   "type": "Software",
+   "locations": [
+    "Simi Valley, CA"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": "Defense/gov: often requires U.S. citizenship"
+  },
+  {
+   "company": "AeroVironment",
+   "role": "Software Engineering Intern - Underwater Robotics",
+   "type": "Hardware",
+   "locations": [
+    "Pottstown, PA"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": "Defense/gov: often requires U.S. citizenship"
+  },
+  {
+   "company": "Samsung Research America",
+   "role": "SoC Modeling Intern",
+   "type": "Hardware",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "CYLNDR Studios",
+   "role": "Junior Developer Intern",
+   "type": "Software",
+   "locations": [
+    "Durham, NC",
+    "NYC"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Motional",
    "role": "Engineer Intern - Infrastructure, Data Foundry",
    "type": "AI/ML",
@@ -8416,6 +8415,20 @@
    ],
    "posted": "2026-12-18",
    "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Biogen",
+   "role": "Real World Data Analytics Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Remote in USA"
+   ],
+   "posted": "2026-12-18",
+   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -9220,20 +9233,6 @@
    "notes": ""
   },
   {
-   "company": "Genentech",
-   "role": "Technical Development Intern - Pharma - Engineering and Computer Science Focus",
-   "type": "Software",
-   "locations": [
-    "South SF"
-   ],
-   "posted": "2026-12-11",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Atoms",
    "role": "Electrical Engineer Intern",
    "type": "Hardware",
@@ -9458,20 +9457,6 @@
    "fit": "Low",
    "hardwarePick": false,
    "notes": "Defense/gov: often requires U.S. citizenship"
-  },
-  {
-   "company": "Genentech",
-   "role": "2027 Fall Intern - Multiple Teams",
-   "type": "AI/ML",
-   "locations": [
-    "South SF"
-   ],
-   "posted": "2026-12-09",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
   },
   {
    "company": "Bayesian Health",
@@ -9869,20 +9854,6 @@
    "notes": ""
   },
   {
-   "company": "Solventum",
-   "role": "Data Science Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Eagan, MN"
-   ],
-   "posted": "2026-12-06",
-   "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "TerraPower",
    "role": "Operations Technical Data Intern",
    "type": "AI/ML",
@@ -9996,20 +9967,6 @@
    "notes": ""
   },
   {
-   "company": "TerraPower",
-   "role": "Digital Twin Developer Intern",
-   "type": "Software",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "posted": "2026-12-04",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Snap",
    "role": "Research Intern",
    "type": "AI/ML",
@@ -10053,20 +10010,6 @@
    "notes": ""
   },
   {
-   "company": "Johnson Controls",
-   "role": "Digital Engineering Intern",
-   "type": "AI/ML",
-   "locations": [
-    "New Freedom, PA"
-   ],
-   "posted": "2026-12-03",
-   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Analog Devices",
    "role": "Design Evaluation Engineer Intern - Summer 2027",
    "type": "Hardware",
@@ -10089,20 +10032,6 @@
    ],
    "posted": "2026-12-03",
    "url": "https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Intuitive Surgical",
-   "role": "Medical Imaging Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "posted": "2026-12-02",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668289",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -10245,20 +10174,6 @@
    ],
    "posted": "2026-12-02",
    "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Revelyst",
-   "role": "Marketing Analyst Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Irvine, CA"
-   ],
-   "posted": "2026-12-02",
-   "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -10456,20 +10371,6 @@
    ],
    "posted": "2026-11-30",
    "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Paccar",
-   "role": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
-   "type": "AI/ML",
-   "locations": [
-    "Mount Vernon, WA"
-   ],
-   "posted": "2026-11-30",
-   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -12409,20 +12310,6 @@
    "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
-   "company": "Highmark Health",
-   "role": "Enterprise Data Governance Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Pittsburgh, PA"
-   ],
-   "posted": "2026-10-26",
-   "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Scout Clean Energy",
    "role": "Renewable Energy Analyst Intern",
    "type": "AI/ML",
@@ -12813,20 +12700,6 @@
    ],
    "posted": "2026-10-14",
    "url": "https://boards.greenhouse.io/point72/jobs/8885299002",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Nissan Global",
-   "role": "People Analytics Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Franklin, TN"
-   ],
-   "posted": "2026-10-14",
-   "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/People-Analytics-Intern---Summer-2027---Franklin--TN_R00214301",
    "score": 0,
    "fit": "Low",
    "hardwarePick": false,
@@ -13259,18 +13132,18 @@
    "notes": ""
   },
   {
-   "company": "CACI",
-   "role": "Software Engineer Intern",
-   "type": "Software",
+   "company": "Moderna",
+   "role": "Biometrics Intern",
+   "type": "AI/ML",
    "locations": [
-    "Omaha, NE"
+    "Cambridge, MA"
    ],
    "posted": "2026-09-29",
-   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Omaha-NE-US/Software-Engineer-Intern---Summer-2027_332776",
+   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865",
    "score": 0,
    "fit": "Low",
    "hardwarePick": false,
-   "notes": "Defense/gov: often requires U.S. citizenship"
+   "notes": ""
   },
   {
    "company": "Blue Cross Blue Shield of Michigan",
@@ -13548,6 +13421,20 @@
    ],
    "posted": "2026-09-16",
    "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Summer-2027-Software-Engineering-Intern_8550",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": "Defense/gov: often requires U.S. citizenship"
+  },
+  {
+   "company": "General Dynamics Information Technology",
+   "role": "Software Development Intern",
+   "type": "Software",
+   "locations": [
+    "Falls Church, VA"
+   ],
+   "posted": "2026-09-15",
+   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406",
    "score": 0,
    "fit": "Low",
    "hardwarePick": false,
@@ -14225,6 +14112,20 @@
    "notes": ""
   },
   {
+   "company": "HD Supply",
+   "role": "Artificial Intelligence and Data Science Intern - Artificial Intelligence & Data Science",
+   "type": "AI/ML",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "posted": "2026-09-02",
+   "url": "https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Graduate-Intern--Artificial-Intelligence---Data-Science---Summer-2027_R26004952",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Travelers",
    "role": "Business Insights & Analytics Intern - BI&A LDP",
    "type": "AI/ML",
@@ -14324,33 +14225,6 @@
    "fit": "Low",
    "hardwarePick": false,
    "notes": ""
-  },
-  {
-   "company": "AeroVironment",
-   "role": "Software Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "Germantown, MD",
-    "Annapolis Junction, MD",
-    "Pottstown, PA",
-    "Albuquerque, NM",
-    "Sunrise, FL",
-    "Arlington County, Arlington, VA",
-    "Melbourne, FL",
-    "Petaluma, CA",
-    "Minneapolis, MN",
-    "San Luis Obispo, CA",
-    "Huntsville, AL",
-    "San Diego, CA",
-    "Moorpark, CA",
-    "Simi Valley, CA"
-   ],
-   "posted": "2026-09-01",
-   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Software-Engineering-Intern_8611",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
    "company": "The Home Depot",
@@ -15017,6 +14891,20 @@
    "notes": ""
   },
   {
+   "company": "Infleqtion",
+   "role": "Quantum Software Intern",
+   "type": "Software",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
+   "score": -2,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "General Dynamics Information Technology",
    "role": "Data Analytics Associate Intern",
    "type": "AI/ML",
@@ -15039,20 +14927,6 @@
    ],
    "posted": "2026-12-17",
    "url": "https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors",
-   "score": -2,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Humana",
-   "role": "Supply Chain & Business Intelligence Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Ohio"
-   ],
-   "posted": "2026-12-17",
-   "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906",
    "score": -2,
    "fit": "Low",
    "hardwarePick": false,
@@ -15085,6 +14959,20 @@
    "fit": "Low",
    "hardwarePick": false,
    "notes": ""
+  },
+  {
+   "company": "General Dynamics Information Technology",
+   "role": "Technical Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Falls Church, VA"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3",
+   "score": -2,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
    "company": "Ralliant",
@@ -15237,20 +15125,6 @@
    ],
    "posted": "2026-10-05",
    "url": "https://jobs.eu.lever.co/cirrus/df033a94-155f-427f-a178-88bd18c3d5ec/apply",
-   "score": -2,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "GlobalFoundries",
-   "role": "Circuit Design Intern",
-   "type": "Hardware",
-   "locations": [
-    "Austin, TX"
-   ],
-   "posted": "2026-09-28",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Circuit-Design-Intern--Master-s-or-PhD--Summer-2027-_JR-2604363",
    "score": -2,
    "fit": "Low",
    "hardwarePick": false,
@@ -15431,33 +15305,6 @@
    "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
-   "company": "AeroVironment",
-   "role": "Autonomy & Robotics Engineer Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Germantown, MD",
-    "Dayton, OH",
-    "Pottstown, PA",
-    "Albuquerque, NM",
-    "Sunrise, FL",
-    "Arlington County, Arlington, VA",
-    "Melbourne, FL",
-    "Petaluma, CA",
-    "Minneapolis, MN",
-    "Herndon, VA",
-    "Huntsville, AL",
-    "San Diego, CA",
-    "Moorpark, CA",
-    "Simi Valley, CA"
-   ],
-   "posted": "2026-10-08",
-   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8556",
-   "score": -3,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": "Defense/gov: often requires U.S. citizenship"
-  },
-  {
    "company": "Skyworks",
    "role": "Analog IC Design Co-op",
    "type": "Hardware",
@@ -15470,6 +15317,20 @@
    "fit": "Low",
    "hardwarePick": false,
    "notes": ""
+  },
+  {
+   "company": "AeroVironment",
+   "role": "Autonomy & Robotics Engineer Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Moorpark, CA"
+   ],
+   "posted": "2026-09-21",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551",
+   "score": -3,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
    "company": "Skyworks",
