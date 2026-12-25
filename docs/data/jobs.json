@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 18:54 UTC",
- "count": 1095,
+ "updated": "2026-12-25 18:48 UTC",
+ "count": 1125,
  "jobs": [
   {
    "company": "Amazon",
@@ -292,6 +292,96 @@
    "notes": ""
   },
   {
+   "company": "Stanford University",
+   "role": "Research in Energy of Computing in AI & Scientific Applications Intern",
+   "type": "Hardware",
+   "locations": [
+    "Menlo Park, CA"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053",
+   "score": 6,
+   "fit": "High",
+   "hardwarePick": true,
+   "notes": ""
+  },
+  {
+   "company": "Siemens",
+   "role": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+   "type": "Software",
+   "locations": [
+    "Remote in USA"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
+   "score": 6,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Siemens",
+   "role": "AI Software Developer Intern - T&I",
+   "type": "Software",
+   "locations": [
+    "Mason, OH"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
+   "score": 6,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Power Firmware Developer Intern",
+   "type": "Hardware",
+   "locations": [
+    "Austin, TX",
+    "Rochester, MN"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788",
+   "score": 6,
+   "fit": "High",
+   "hardwarePick": true,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "AI Foundations Research Intern - Software Engineer",
+   "type": "AI/ML",
+   "locations": [
+    "Cambridge, MA",
+    "San Jose, CA",
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307",
+   "score": 6,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "AI Software Engineer Intern",
+   "type": "Software",
+   "locations": [
+    "San Jose, CA",
+    "Durham, NC",
+    "NYC",
+    "Poughkeepsie, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
+   "score": 6,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Rolls-Royce Motorcars",
    "role": "Software Engineer Co-op - Data/AI",
    "type": "AI/ML",
@@ -425,6 +515,37 @@
    "posted": "2026-10-30",
    "url": "https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
    "score": 6,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Brady",
+   "role": "Embedded Firmware Engineer Intern",
+   "type": "Hardware",
+   "locations": [
+    "Lexington, KY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806",
+   "score": 5,
+   "fit": "High",
+   "hardwarePick": true,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Software Developer Intern",
+   "type": "Software",
+   "locations": [
+    "Austin, TX",
+    "San Jose, CA",
+    "Durham, NC",
+    "Lowell, MA"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497",
+   "score": 5,
    "fit": "High",
    "hardwarePick": false,
    "notes": ""
@@ -584,20 +705,6 @@
    "score": 5,
    "fit": "High",
    "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "SharkNinja",
-   "role": "Firmware Engineer Intern - Advanced Development",
-   "type": "Hardware",
-   "locations": [
-    "Needham, MA"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006",
-   "score": 5,
-   "fit": "High",
-   "hardwarePick": true,
    "notes": ""
   },
   {
@@ -809,6 +916,104 @@
    "posted": "2026-08-03",
    "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail",
    "score": 5,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Ruan",
+   "role": "Application Development Intern",
+   "type": "Software",
+   "locations": [
+    "Des Moines, IA"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Siemens",
+   "role": "Software Development Intern - EDA",
+   "type": "Software",
+   "locations": [
+    "Burlington, MA"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Siemens",
+   "role": "Software Engineer Intern - Product Engineering Software",
+   "type": "Software",
+   "locations": [
+    "Costa Mesa, CA"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Hardware and Systems Developer Intern",
+   "type": "Hardware",
+   "locations": [
+    "Austin, TX"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Back End Developer Intern",
+   "type": "Software",
+   "locations": [
+    "Poughkeepsie, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Siemens",
+   "role": "Software Developer Intern",
+   "type": "Software",
+   "locations": [
+    "Burlington, MA"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Siemens",
+   "role": "Software Developer Intern",
+   "type": "Software",
+   "locations": [
+    "Burlington, MA"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804",
+   "score": 4,
    "fit": "High",
    "hardwarePick": false,
    "notes": ""
@@ -1307,6 +1512,20 @@
    "notes": ""
   },
   {
+   "company": "Brooklyn Public Library",
+   "role": "Web Applications Intern - Web Applications",
+   "type": "Software",
+   "locations": [
+    "Brooklyn, NY"
+   ],
+   "posted": "2026-12-15",
+   "url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Freddie Mac",
    "role": "Software Engineering and Data Intern",
    "type": "Software",
@@ -1798,30 +2017,14 @@
    "notes": ""
   },
   {
-   "company": "Illumio",
-   "role": "Engineering Intern - Architecture Platform",
-   "type": "Software",
+   "company": "SharkNinja",
+   "role": "Firmware Engineer Intern - Advanced Development",
+   "type": "Hardware",
    "locations": [
-    "Sunnyvale, CA"
+    "Needham, MA"
    ],
    "posted": "2026-11-24",
-   "url": "https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application?embed=true",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Amazon",
-   "role": "Front-End Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "Seattle, WA",
-    "Chicago, IL",
-    "Bellevue, WA"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006",
    "score": 4,
    "fit": "High",
    "hardwarePick": false,
@@ -2122,16 +2325,91 @@
    "notes": ""
   },
   {
-   "company": "TikTok",
-   "role": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
+   "company": "TowneBank",
+   "role": "Customer Information Systems Intern - Multiple Teams",
    "type": "AI/ML",
    "locations": [
-    "Seattle, WA"
+    "Suffolk, VA"
    ],
-   "posted": "2026-08-03",
-   "url": "https://lifeattiktok.com/search/7667934792727906565",
-   "score": 4,
-   "fit": "High",
+   "posted": "2026-12-25",
+   "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Siemens",
+   "role": "Cross-Domain Manufacturing Systems Engineering Intern - T&I",
+   "type": "Hardware",
+   "locations": [
+    "Detroit, MI",
+    "Wilsonville, OR"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/519896",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "PennEngineering",
+   "role": "AI & Data Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Danboro, PA",
+    "United States"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "AI-Native Hardware-Software Co-design Research Intern",
+   "type": "AI/ML",
+   "locations": [
+    "San Jose, CA",
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "AI Foundations Research Intern - Research Scientist",
+   "type": "AI/ML",
+   "locations": [
+    "Cambridge, MA",
+    "San Jose, CA",
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Microarchitecture / Software Intern - AI Accelerators Research",
+   "type": "Hardware",
+   "locations": [
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416",
+   "score": 3,
+   "fit": "Medium",
    "hardwarePick": false,
    "notes": ""
   },
@@ -2242,6 +2520,20 @@
    ],
    "posted": "2026-12-23",
    "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Takeda",
+   "role": "Manufacturing Science AI/ML Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Round Lake, IL"
+   ],
+   "posted": "2026-12-23",
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -2588,6 +2880,20 @@
    "notes": ""
   },
   {
+   "company": "Takeda",
+   "role": "Quality Systems Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Skydio",
    "role": "Camera Systems Engineering Intern",
    "type": "Hardware",
@@ -2753,20 +3059,6 @@
    ],
    "posted": "2026-12-11",
    "url": "https://lifeattiktok.com/search/7717552744619428101",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Synopsys",
-   "role": "GPU-Accelerated Design Analysis & Verification Intern",
-   "type": "Hardware",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "posted": "2026-12-11",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20084",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -3370,28 +3662,30 @@
    "notes": ""
   },
   {
-   "company": "General Dynamics Information Technology",
-   "role": "Artificial Intelligence/Machine Learning Software Development and Engineer Intern",
+   "company": "Illumio",
+   "role": "Engineering Intern - Architecture Platform",
    "type": "Software",
    "locations": [
-    "Bossier City, LA"
+    "Sunnyvale, CA"
    ],
    "posted": "2026-11-24",
-   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
+   "url": "https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application?embed=true",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
-   "notes": "Defense/gov: often requires U.S. citizenship"
+   "notes": ""
   },
   {
-   "company": "ASRC Federal",
-   "role": "Business Systems Development & Data Integration Intern",
-   "type": "AI/ML",
+   "company": "Amazon",
+   "role": "Front-End Engineer Intern",
+   "type": "Software",
    "locations": [
-    "Aberdeen Proving Ground, MD"
+    "Seattle, WA",
+    "Chicago, IL",
+    "Bellevue, WA"
    ],
    "posted": "2026-11-24",
-   "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059",
+   "url": "https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -4274,20 +4568,6 @@
    ],
    "posted": "2026-10-22",
    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Legence",
-   "role": "Software Development Intern - Summer 2027",
-   "type": "Software",
-   "locations": [
-    "Long Beach, CA"
-   ],
-   "posted": "2026-10-22",
-   "url": "https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -5353,20 +5633,6 @@
    "notes": ""
   },
   {
-   "company": "Interactive Brokers",
-   "role": "Software Developer Intern",
-   "type": "Software",
-   "locations": [
-    "Greenwich, CT"
-   ],
-   "posted": "2026-08-19",
-   "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2135",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "TikTok",
    "role": "Software Engineer Intern - TikTok Search Data Infra",
    "type": "Software",
@@ -5607,20 +5873,6 @@
   },
   {
    "company": "TikTok",
-   "role": "Backend Software Engineer Intern - Product Infrastructure",
-   "type": "Software",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-08-04",
-   "url": "https://lifeattiktok.com/search/7667935633764370741",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
    "role": "Backend Software Engineer Intern - Global E-Commerce",
    "type": "Software",
    "locations": [
@@ -5642,20 +5894,6 @@
    ],
    "posted": "2026-08-04",
    "url": "https://lifeattiktok.com/search/7669705785962727733",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
-   "role": "Software Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-08-04",
-   "url": "https://lifeattiktok.com/search/7668921505254410549",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -5775,20 +6013,6 @@
   },
   {
    "company": "TikTok",
-   "role": "Backend Software Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-08-03",
-   "url": "https://lifeattiktok.com/search/7667934635573692725",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
    "role": "Software Engineer Intern - Ads Measurement Signal and Privacy",
    "type": "Software",
    "locations": [
@@ -5803,48 +6027,6 @@
   },
   {
    "company": "TikTok",
-   "role": "Backend Software Engineer Intern - Innovative Growth",
-   "type": "Software",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-08-03",
-   "url": "https://lifeattiktok.com/search/7667934860750063925",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
-   "role": "Backend Software Engineer Intern - Digital Content Center",
-   "type": "Software",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-08-03",
-   "url": "https://lifeattiktok.com/search/7667934302872537397",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
-   "role": "Software Engineer Intern - Social Friending",
-   "type": "Software",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-08-03",
-   "url": "https://lifeattiktok.com/search/7667935399050692917",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
    "role": "Software Engineer Intern - Data Architecture - E-commerce",
    "type": "Software",
    "locations": [
@@ -5852,48 +6034,6 @@
    ],
    "posted": "2026-08-03",
    "url": "https://lifeattiktok.com/search/7668582146236631349",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
-   "role": "Backend Software Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-08-03",
-   "url": "https://lifeattiktok.com/search/7667933335084124469",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
-   "role": "Software Engineer Intern - Agentic Creation-Effect Platform",
-   "type": "Software",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-08-03",
-   "url": "https://lifeattiktok.com/search/7668445566565321013",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
-   "role": "Software Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-08-03",
-   "url": "https://lifeattiktok.com/search/7668675500744837381",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -5922,20 +6062,6 @@
    ],
    "posted": "2026-08-03",
    "url": "https://lifeattiktok.com/search/7667935739300317493",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
-   "role": "Frontend Software Engineer Intern - Ads Measurement Signal and Privacy",
-   "type": "Software",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-08-03",
-   "url": "https://lifeattiktok.com/search/7668584161852229893",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -6077,6 +6203,20 @@
    "posted": "2026-07-09",
    "url": "https://jobs.ashbyhq.com/pylon-labs/fcea8b52-81f1-4b0c-b575-d7b180faec4d/application",
    "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Hardware Developer Intern",
+   "type": "Hardware",
+   "locations": [
+    "Austin, TX"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094",
+   "score": 2,
    "fit": "Medium",
    "hardwarePick": false,
    "notes": ""
@@ -6241,15 +6381,28 @@
    "notes": ""
   },
   {
-   "company": "SambaNova Systems",
-   "role": "Runtime Engineer Intern",
+   "company": "General Dynamics Information Technology",
+   "role": "Artificial Intelligence/Machine Learning Software Development and Engineer Intern",
    "type": "Software",
    "locations": [
-    "Austin, TX",
-    "San Jose, CA"
+    "Bossier City, LA"
    ],
    "posted": "2026-11-24",
-   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004",
+   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
+   "score": 2,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": "Defense/gov: often requires U.S. citizenship"
+  },
+  {
+   "company": "ASRC Federal",
+   "role": "Business Systems Development & Data Integration Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Aberdeen Proving Ground, MD"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059",
    "score": 2,
    "fit": "Medium",
    "hardwarePick": false,
@@ -6435,20 +6588,6 @@
    ],
    "posted": "2026-11-16",
    "url": "https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364",
-   "score": 2,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
-   "role": "Machine Learning Scientist Intern - Local Services",
-   "type": "AI/ML",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-11-13",
-   "url": "https://lifeattiktok.com/search/7703925583541979445",
    "score": 2,
    "fit": "Medium",
    "hardwarePick": false,
@@ -7984,6 +8123,91 @@
    "notes": ""
   },
   {
+   "company": "TowneBank",
+   "role": "Summer Intern - Data",
+   "type": "AI/ML",
+   "locations": [
+    "Raleigh, NC",
+    "Norfolk, VA"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Siemens",
+   "role": "Physical Design & Product Engineering Intern - EDA",
+   "type": "Hardware",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531573",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Siemens",
+   "role": "3D Tech Intern",
+   "type": "Software",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Southern First Bank",
+   "role": "Information Technology Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Greenville, SC"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Southern First Bank",
+   "role": "Development/Programming Intern",
+   "type": "Software",
+   "locations": [
+    "Greenville, SC"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "iA",
+   "role": "Data Analyst Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Binghamton, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "CLO Virtual Fashion",
    "role": "R&D Intern",
    "type": "Software",
@@ -8020,6 +8244,34 @@
    ],
    "posted": "2026-12-24",
    "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Public Service Enterprise Group",
+   "role": "IT Intern - EAPS Integration",
+   "type": "Software",
+   "locations": [
+    "Newark, NJ"
+   ],
+   "posted": "2026-12-24",
+   "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Dedicated Computing",
+   "role": "Component Engineering Intern - BOM Change and Lifecycle",
+   "type": "Hardware",
+   "locations": [
+    "Waukesha, WI"
+   ],
+   "posted": "2026-12-24",
+   "url": "https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -8457,6 +8709,20 @@
    ],
    "posted": "2026-12-21",
    "url": "https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Takeda",
+   "role": "Business Excellence Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Round Lake, IL"
+   ],
+   "posted": "2026-12-21",
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -8953,20 +9219,6 @@
    "notes": ""
   },
   {
-   "company": "Synopsys",
-   "role": "R&D Engineering Intern",
-   "type": "Software",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "posted": "2026-12-16",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20028",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Nightwing Intelligence Solutions",
    "role": "Software Developer Intern/Co-op",
    "type": "Software",
@@ -9185,6 +9437,20 @@
    ],
    "posted": "2026-12-16",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Takeda",
+   "role": "Process Data Engineer Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "posted": "2026-12-16",
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -10587,42 +10853,15 @@
    "notes": ""
   },
   {
-   "company": "Medpace",
-   "role": "Clinical Intelligence Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Cincinnati, OH"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://careers.medpace.com/jobs/13558?icims=1&lang=en-us",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Blizzard Entertainment",
-   "role": "Tech Art Intern",
+   "company": "SambaNova Systems",
+   "role": "Runtime Engineer Intern",
    "type": "Software",
    "locations": [
-    "Irvine, CA"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "ASML",
-   "role": "Data Analyst Intern",
-   "type": "AI/ML",
-   "locations": [
+    "Austin, TX",
     "San Jose, CA"
    ],
    "posted": "2026-11-24",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833",
+   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -11167,6 +11406,34 @@
    "notes": ""
   },
   {
+   "company": "IBM",
+   "role": "Quantum Control Systems FPGA Developer Intern",
+   "type": "Hardware",
+   "locations": [
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Quantum Algorithms and Quantum Machine Learning Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Nokia",
    "role": "Photonic Test Co-op",
    "type": "Hardware",
@@ -11237,18 +11504,46 @@
    "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
-   "company": "Johns Hopkins Applied Physics Laboratory",
-   "role": "Artificial Intelligence and Complex Systems Intern",
+   "company": "Medpace",
+   "role": "Clinical Intelligence Intern",
    "type": "AI/ML",
    "locations": [
-    "Laurel, MD"
+    "Cincinnati, OH"
    ],
    "posted": "2026-11-24",
-   "url": "https://careers.jhuapl.edu/jobs/60935?icims=1&lang=en-us",
+   "url": "https://careers.medpace.com/jobs/13558?icims=1&lang=en-us",
    "score": 0,
    "fit": "Low",
    "hardwarePick": false,
-   "notes": "Defense/gov: often requires U.S. citizenship"
+   "notes": ""
+  },
+  {
+   "company": "Blizzard Entertainment",
+   "role": "Tech Art Intern",
+   "type": "Software",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "ASML",
+   "role": "Data Analyst Intern",
+   "type": "AI/ML",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
   },
   {
    "company": "The Toro Company",
@@ -13051,6 +13346,20 @@
    "notes": ""
   },
   {
+   "company": "Lansing Board of Water & Light",
+   "role": "Geographical Information System Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Lansing, MI"
+   ],
+   "posted": "2026-10-07",
+   "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Meta",
    "role": "Data Scientist Intern - Product Analytics",
    "type": "AI/ML",
@@ -14048,6 +14357,20 @@
    "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
+   "company": "Meijer",
+   "role": "Data Science Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Grand Rapids, MI"
+   ],
+   "posted": "2026-09-08",
+   "url": "https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Medpace",
    "role": "Clinical Informatics Intern",
    "type": "AI/ML",
@@ -14729,20 +15052,6 @@
   },
   {
    "company": "TikTok",
-   "role": "Data Science Intern - TikTok Live",
-   "type": "AI/ML",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "posted": "2026-08-04",
-   "url": "https://lifeattiktok.com/search/7669700822370945333",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "TikTok",
    "role": "Research Engineer Intern - Monetization Technology - Business Integrity",
    "type": "AI/ML",
    "locations": [
@@ -14884,6 +15193,20 @@
    "notes": ""
   },
   {
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "role": "Artificial Intelligence and Complex Systems Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Laurel, MD"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://careers.jhuapl.edu/jobs/60935?icims=1&lang=en-us",
+   "score": -1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": "Defense/gov: often requires U.S. citizenship"
+  },
+  {
    "company": "Anduril",
    "role": "Business Systems Engineer Intern",
    "type": "Software",
@@ -14977,6 +15300,124 @@
    "posted": "2026-09-10",
    "url": "https://impulsespace.pinpointhq.com/en/postings/2b03cd5d-4a58-48a0-81f4-ea8c8c7bcd2a?ats=pinpointhq",
    "score": -1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Quantum Data Scientist Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776",
+   "score": -2,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Research Intern - Superconducting Circuit Design for Quantum Computing",
+   "type": "Hardware",
+   "locations": [
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129",
+   "score": -2,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Quantum Error Correction Theory Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910",
+   "score": -2,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Quantum Control Distributed Runtime Intern",
+   "type": "Software",
+   "locations": [
+    "Cambridge, MA",
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
+   "score": -2,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Hardware Developer Intern - Supply Chain",
+   "type": "Hardware",
+   "locations": [
+    "Rochester, NY",
+    "Poughkeepsie, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135",
+   "score": -2,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Quantum Hardware EDA & Circuit Design Intern",
+   "type": "Hardware",
+   "locations": [
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901",
+   "score": -2,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Quantum Data Analyst Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Cambridge, MA",
+    "San Jose, CA",
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431",
+   "score": -2,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Quantum Performance and Demonstrations Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Cambridge, MA",
+    "San Jose, CA",
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-25",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798",
+   "score": -2,
    "fit": "Low",
    "hardwarePick": false,
    "notes": ""
@@ -15194,20 +15635,6 @@
    "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
-   "company": "Draper",
-   "role": "Simulation Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "Cambridge, MA"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
-   "score": -2,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": "Defense/gov: often requires U.S. citizenship"
-  },
-  {
    "company": "Cirrus Logic",
    "role": "Analog Design Engineer Intern",
    "type": "Hardware",
@@ -15220,6 +15647,20 @@
    "fit": "Low",
    "hardwarePick": false,
    "notes": ""
+  },
+  {
+   "company": "Draper",
+   "role": "Simulation Engineer Intern",
+   "type": "Software",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
+   "score": -3,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
    "company": "Shield AI",
