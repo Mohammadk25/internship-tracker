@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 17:43 UTC",
- "count": 1216,
+ "updated": "2026-12-27 18:07 UTC",
+ "count": 1228,
  "jobs": [
   {
    "company": "MIT Lincoln Laboratory",
@@ -1497,6 +1497,20 @@
    "notes": ""
   },
   {
+   "company": "Publishers Circulation Fulfillment",
+   "role": "IT Intern - Software Development",
+   "type": "Software",
+   "locations": [
+    "Remote in USA"
+   ],
+   "posted": "2026-12-18",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Motorola Solutions",
    "role": "Android Platform Software Engineer Intern",
    "type": "Software",
@@ -2082,24 +2096,6 @@
    "notes": ""
   },
   {
-   "company": "Atoms",
-   "role": "Software Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "Seattle, WA",
-    "SF",
-    "LA",
-    "NYC",
-    "Mountain View, CA"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Staples",
    "role": "Full Stack Software Engineer Intern",
    "type": "Software",
@@ -2418,6 +2414,20 @@
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921",
    "score": 4,
    "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "CLEAR",
+   "role": "Conversational AI & Member Experience Intern",
+   "type": "AI/ML",
+   "locations": [
+    "NYC"
+   ],
+   "posted": "2026-12-27",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+   "score": 3,
+   "fit": "Medium",
    "hardwarePick": false,
    "notes": ""
   },
@@ -3961,6 +3971,24 @@
    ],
    "posted": "2026-11-30",
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Atoms",
+   "role": "Software Engineer Intern",
+   "type": "Software",
+   "locations": [
+    "Seattle, WA",
+    "SF",
+    "LA",
+    "NYC",
+    "Mountain View, CA"
+   ],
+   "posted": "2026-11-26",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -8572,6 +8600,20 @@
    "notes": ""
   },
   {
+   "company": "CLEAR",
+   "role": "Engineering Intern",
+   "type": "Software",
+   "locations": [
+    "NYC"
+   ],
+   "posted": "2026-12-27",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "MIT Lincoln Laboratory",
    "role": "Rapid Prototyping Electrical Engineer Co-op - Group",
    "type": "Hardware",
@@ -9301,6 +9343,20 @@
    "notes": ""
   },
   {
+   "company": "City of Huntsville",
+   "role": "GIS Technical Assistant Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "posted": "2026-12-23",
+   "url": "https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Seagate Technology",
    "role": "AFM Software and Data Analytics Development Intern",
    "type": "Software",
@@ -9507,6 +9563,20 @@
    ],
    "posted": "2026-12-22",
    "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Village of Hoffman Estates",
+   "role": "Spatial Technology Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Hoffman Estates, IL"
+   ],
+   "posted": "2026-12-22",
+   "url": "https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -10166,6 +10236,20 @@
    ],
    "posted": "2026-12-17",
    "url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Central Arizona Project",
+   "role": "Data Science Intern - Water Resources",
+   "type": "AI/ML",
+   "locations": [
+    "Phoenix, AZ"
+   ],
+   "posted": "2026-12-17",
+   "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -11679,6 +11763,20 @@
    "notes": ""
   },
   {
+   "company": "City of Saint Paul",
+   "role": "GIS Engineering Intern",
+   "type": "AI/ML",
+   "locations": [
+    "St Paul, MN"
+   ],
+   "posted": "2026-12-02",
+   "url": "https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "iHeartMedia",
    "role": "Sales Research Insights Intern",
    "type": "AI/ML",
@@ -11828,6 +11926,20 @@
    ],
    "posted": "2026-12-01",
    "url": "https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Girl Scouts of Eastern Missouri",
+   "role": "Data Quality Intern",
+   "type": "AI/ML",
+   "locations": [
+    "St. Louis, MO"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -12630,6 +12742,20 @@
    "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
+   "company": "ManTech",
+   "role": "C++ Developer Intern",
+   "type": "Software",
+   "locations": [
+    "Lexington Park, MD"
+   ],
+   "posted": "2026-11-25",
+   "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Medpace",
    "role": "Clinical Intelligence Intern",
    "type": "AI/ML",
@@ -12666,6 +12792,20 @@
    ],
    "posted": "2026-11-24",
    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Fairfax Water",
+   "role": "Technical Services Aide Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Fairfax, VA"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://www.governmentjobs.com/careers/fairfaxwater/jobs/5561422-0",
    "score": 0,
    "fit": "Low",
    "hardwarePick": false,
@@ -14784,6 +14924,20 @@
    "notes": ""
   },
   {
+   "company": "Dimensional Innovations",
+   "role": "Creative Technology Intern",
+   "type": "Software",
+   "locations": [
+    "Overland Park, KS"
+   ],
+   "posted": "2026-09-29",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/51fd92324c8b2195d32bd3db9eaccd81/jobs/223288",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Blue Cross Blue Shield of Michigan",
    "role": "Data Analytics Intern - HEDIS",
    "type": "AI/ML",
@@ -15272,6 +15426,20 @@
    ],
    "posted": "2026-09-14",
    "url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "MP+F",
+   "role": "Data Analytics Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Nashville, TN"
+   ],
+   "posted": "2026-09-14",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067",
    "score": 0,
    "fit": "Low",
    "hardwarePick": false,
