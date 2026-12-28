@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27 18:07 UTC",
- "count": 1228,
+ "updated": "2026-12-28 22:38 UTC",
+ "count": 1234,
  "jobs": [
   {
    "company": "MIT Lincoln Laboratory",
@@ -69,6 +69,21 @@
    "posted": "2026-09-03",
    "url": "https://jobs.ashbyhq.com/apex-technology-inc/4203604c-2330-4c89-8432-37af718a6bda/application?embed=true",
    "score": 9,
+   "fit": "High",
+   "hardwarePick": true,
+   "notes": ""
+  },
+  {
+   "company": "Doosan",
+   "role": "Embedded Software Engineer Intern",
+   "type": "Hardware",
+   "locations": [
+    "Bismarck, ND",
+    "Fargo, ND"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors",
+   "score": 8,
    "fit": "High",
    "hardwarePick": true,
    "notes": ""
@@ -317,6 +332,20 @@
    "score": 7,
    "fit": "High",
    "hardwarePick": true,
+   "notes": ""
+  },
+  {
+   "company": "Intel",
+   "role": "AI Software Engineer Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Phoenix, AZ"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
+   "score": 6,
+   "fit": "High",
+   "hardwarePick": false,
    "notes": ""
   },
   {
@@ -977,6 +1006,63 @@
    "notes": ""
   },
   {
+   "company": "Milwaukee Bucks",
+   "role": "Digital Platforms Developer Intern",
+   "type": "Software",
+   "locations": [
+    "Milwaukee, WI"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "MTSI",
+   "role": "Software Development Intern",
+   "type": "Software",
+   "locations": [
+    "St. Louis, MO"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://mtsi-va.eightfold.ai/careers/job/1133916568075",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "RWE",
+   "role": "AI Engineer Intern",
+   "type": "Software",
+   "locations": [
+    "Austin, TX",
+    "Chicago, IL"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Maximus",
+   "role": "Software Engineer Intern - Digital Solutions",
+   "type": "Software",
+   "locations": [
+    "Princeton, NJ"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://maximus.avature.net/careers/Job-Description/45786",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Yazaki",
    "role": "Software Engineer Intern - EI Software",
    "type": "Software",
@@ -1041,20 +1127,6 @@
    ],
    "posted": "2026-12-26",
    "url": "https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Ruan",
-   "role": "Application Development Intern",
-   "type": "Software",
-   "locations": [
-    "Des Moines, IA"
-   ],
-   "posted": "2026-12-25",
-   "url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
    "score": 4,
    "fit": "High",
    "hardwarePick": false,
@@ -1167,6 +1239,20 @@
    ],
    "posted": "2026-12-24",
    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Beli",
+   "role": "Software Engineer Intern",
+   "type": "Software",
+   "locations": [
+    "NYC"
+   ],
+   "posted": "2026-12-24",
+   "url": "https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true",
    "score": 4,
    "fit": "High",
    "hardwarePick": false,
@@ -1781,6 +1867,20 @@
    "notes": ""
   },
   {
+   "company": "Cypherpunk",
+   "role": "Software Engineer Intern",
+   "type": "Software",
+   "locations": [
+    "NYC"
+   ],
+   "posted": "2026-12-10",
+   "url": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Motorola Solutions",
    "role": "Audio Software Engineering Intern",
    "type": "AI/ML",
@@ -2209,20 +2309,6 @@
    "notes": ""
   },
   {
-   "company": "ABB",
-   "role": "AI Engineering Intern - Business Systems",
-   "type": "Software",
-   "locations": [
-    "Cary, NC"
-   ],
-   "posted": "2026-10-06",
-   "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Expedia Group",
    "role": "Software Development Engineer Intern",
    "type": "Software",
@@ -2414,6 +2500,62 @@
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921",
    "score": 4,
    "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "CareSource",
+   "role": "2027 Summer Internship - IT Encounter modernization and Automation",
+   "type": "AI/ML",
+   "locations": [
+    "Remote in USA"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Genentech",
+   "role": "Applied AI for In Vivo Scientific Workflows Intern",
+   "type": "Software",
+   "locations": [
+    "South SF"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Ingersoll Rand",
+   "role": "AI SAP Center of Excellence Intern",
+   "type": "Software",
+   "locations": [
+    "Davidson, NC"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "J. Wagner",
+   "role": "Analytics and AI Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Plymouth, MN"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors",
+   "score": 3,
+   "fit": "Medium",
    "hardwarePick": false,
    "notes": ""
   },
@@ -3360,20 +3502,6 @@
    ],
    "posted": "2026-12-14",
    "url": "https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Genentech",
-   "role": "Machine Learning Scientist Intern - AI for Drug Discovery - AIDD",
-   "type": "AI/ML",
-   "locations": [
-    "South SF"
-   ],
-   "posted": "2026-12-14",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -4353,6 +4481,21 @@
    "notes": ""
   },
   {
+   "company": "All Purpose",
+   "role": "Student Researcher Application Intern",
+   "type": "AI/ML",
+   "locations": [
+    "SF",
+    "NYC"
+   ],
+   "posted": "2026-11-11",
+   "url": "https://jobs.ashbyhq.com/allpurpose/e345d985-1d90-481b-a0c2-71bca08796fe/application?embed=true",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "REGENT",
    "role": "Mission Software Engineering Intern",
    "type": "Software",
@@ -4493,20 +4636,6 @@
    ],
    "posted": "2026-11-06",
    "url": "https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Waymo",
-   "role": "Software Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "SF"
-   ],
-   "posted": "2026-11-06",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -6598,6 +6727,20 @@
    "notes": ""
   },
   {
+   "company": "Keurig Dr Pepper",
+   "role": "Quality Data Analytics Intern - Quality Data Analytics, Research & Development",
+   "type": "AI/ML",
+   "locations": [
+    "Frisco, TX"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://kdrp.eightfold.ai/careers/job/1305714951841",
+   "score": 2,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "StataCorp",
    "role": "Econometrics Intern",
    "type": "Software",
@@ -6663,34 +6806,6 @@
    ],
    "posted": "2026-12-25",
    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1",
-   "score": 2,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Learfield",
-   "role": "Partner Intelligence Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Dallas, TX"
-   ],
-   "posted": "2026-12-18",
-   "url": "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1",
-   "score": 2,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "SIDEARM Sports",
-   "role": "Partner Intelligence Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Dallas, TX"
-   ],
-   "posted": "2026-12-18",
-   "url": "https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680",
    "score": 2,
    "fit": "Medium",
    "hardwarePick": false,
@@ -7742,20 +7857,6 @@
    "notes": ""
   },
   {
-   "company": "ABB",
-   "role": "AI Engineering ERP Intern",
-   "type": "Software",
-   "locations": [
-    "Cary, NC"
-   ],
-   "posted": "2026-10-06",
-   "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711",
-   "score": 2,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Pangram Labs",
    "role": "AI Research Intern",
    "type": "AI/ML",
@@ -8600,6 +8701,118 @@
    "notes": ""
   },
   {
+   "company": "Milwaukee Bucks",
+   "role": "Business Strategy & Analytics Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Milwaukee, WI"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "ICM",
+   "role": "Commercial Analyst Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Colwich, KS"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "TerraForm Power",
+   "role": "Performance Engineering Intern",
+   "type": "AI/ML",
+   "locations": [
+    "NYC"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Port Authority NY NJ",
+   "role": "Technology & Data Analytics Intern",
+   "type": "AI/ML",
+   "locations": [
+    "NYC"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Port Authority NY NJ",
+   "role": "Revenue & Recovery Intern",
+   "type": "AI/ML",
+   "locations": [
+    "NYC"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "MTSI",
+   "role": "Modeling & Simulation Analysis Intern",
+   "type": "AI/ML",
+   "locations": [
+    "St. Louis, MO"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://mtsi-va.eightfold.ai/careers/job/1133916569076",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Gallo",
+   "role": "Geospatial Data Science Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Modesto, CA"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "IBM",
+   "role": "Hardware Developer Intern",
+   "type": "Hardware",
+   "locations": [
+    "Tucson, AZ"
+   ],
+   "posted": "2026-12-28",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "CLEAR",
    "role": "Engineering Intern",
    "type": "Software",
@@ -9239,6 +9452,20 @@
    ],
    "posted": "2026-12-24",
    "url": "https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Beli",
+   "role": "Data Science Intern",
+   "type": "AI/ML",
+   "locations": [
+    "NYC"
+   ],
+   "posted": "2026-12-24",
+   "url": "https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -10060,20 +10287,6 @@
    "notes": ""
   },
   {
-   "company": "DensityAI",
-   "role": "Technical Intern",
-   "type": "Hardware",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "posted": "2026-12-18",
-   "url": "https://job-boards.greenhouse.io/densityai/jobs/4435621009",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Forward Networks",
    "role": "UI Engineer Intern",
    "type": "Software",
@@ -10228,20 +10441,6 @@
    "notes": ""
   },
   {
-   "company": "Lozier",
-   "role": "Enterprise Analytics Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Omaha, NE"
-   ],
-   "posted": "2026-12-17",
-   "url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Central Arizona Project",
    "role": "Data Science Intern - Water Resources",
    "type": "AI/ML",
@@ -10348,20 +10547,6 @@
    ],
    "posted": "2026-12-16",
    "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Barracuda Networks",
-   "role": "Data Engineer Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Campbell, CA"
-   ],
-   "posted": "2026-12-16",
-   "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -10634,20 +10819,6 @@
    "notes": ""
   },
   {
-   "company": "Genentech",
-   "role": "Computational Sciences Intern - Center of Excellence",
-   "type": "Software",
-   "locations": [
-    "South SF"
-   ],
-   "posted": "2026-12-14",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "The State Bar of California",
    "role": "Office of Research & Statistics Intern",
    "type": "AI/ML",
@@ -10656,34 +10827,6 @@
    ],
    "posted": "2026-12-14",
    "url": "https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Genentech",
-   "role": "Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences",
-   "type": "AI/ML",
-   "locations": [
-    "South SF"
-   ],
-   "posted": "2026-12-14",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Costco",
-   "role": "Costco Digital Services Intern - Payment Services",
-   "type": "Software",
-   "locations": [
-    "Issaquah, WA"
-   ],
-   "posted": "2026-12-14",
-   "url": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -11409,20 +11552,6 @@
    "notes": ""
   },
   {
-   "company": "Underwriters Laboratories",
-   "role": "Data Science Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Remote in USA"
-   ],
-   "posted": "2026-12-07",
-   "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "TerraPower",
    "role": "Operations Technical Data Intern",
    "type": "AI/ML",
@@ -11572,6 +11701,20 @@
    ],
    "posted": "2026-12-04",
    "url": "https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "San Diego Zoo Wildlife Alliance",
+   "role": "Conservation Science Fellow - Population Sustainability, Conservation Technology Lab",
+   "type": "AI/ML",
+   "locations": [
+    "Escondido, CA"
+   ],
+   "posted": "2026-12-04",
+   "url": "https://jobs.dayforcehcm.com/en-US/sdzwa/CANDIDATEPORTAL/jobs/26367",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -14711,20 +14854,6 @@
    "notes": ""
   },
   {
-   "company": "Vertiv",
-   "role": "Technical Innovation Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Columbus, OH"
-   ],
-   "posted": "2026-10-05",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279286",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Jain Global",
    "role": "Data Engineer Intern",
    "type": "AI/ML",
@@ -14932,20 +15061,6 @@
    ],
    "posted": "2026-09-29",
    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/51fd92324c8b2195d32bd3db9eaccd81/jobs/223288",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Blue Cross Blue Shield of Michigan",
-   "role": "Data Analytics Intern - HEDIS",
-   "type": "AI/ML",
-   "locations": [
-    "Detroit, MI"
-   ],
-   "posted": "2026-09-28",
-   "url": "https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14838",
    "score": 0,
    "fit": "Low",
    "hardwarePick": false,
@@ -16205,6 +16320,20 @@
    "notes": ""
   },
   {
+   "company": "Blackstone",
+   "role": "Data Science Summer Analyst",
+   "type": "AI/ML",
+   "locations": [
+    "NYC"
+   ],
+   "posted": "2026-08-21",
+   "url": "https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "GE Vernova",
    "role": "Project Engineer Intern - Summer 2027",
    "type": "Software",
@@ -16796,21 +16925,6 @@
   },
   {
    "company": "IBM",
-   "role": "Quantum Control Distributed Runtime Intern",
-   "type": "Software",
-   "locations": [
-    "Cambridge, MA",
-    "Yorktown Heights, NY"
-   ],
-   "posted": "2026-12-25",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
-   "score": -2,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "IBM",
    "role": "Hardware Developer Intern - Supply Chain",
    "type": "Hardware",
    "locations": [
@@ -16883,20 +16997,6 @@
    "fit": "Low",
    "hardwarePick": false,
    "notes": ""
-  },
-  {
-   "company": "General Dynamics Information Technology",
-   "role": "Data Analytics Associate Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Falls Church, VA"
-   ],
-   "posted": "2026-12-21",
-   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1",
-   "score": -2,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
    "company": "Skyworks",
@@ -17279,20 +17379,6 @@
    ],
    "posted": "2026-10-21",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271672007",
-   "score": -3,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": "Defense/gov: often requires U.S. citizenship"
-  },
-  {
-   "company": "Draper",
-   "role": "Acoustic and Vibration Technologies Intern - Summer 2027",
-   "type": "Hardware",
-   "locations": [
-    "Cambridge, MA"
-   ],
-   "posted": "2026-10-13",
-   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1",
    "score": -3,
    "fit": "Low",
    "hardwarePick": false,
