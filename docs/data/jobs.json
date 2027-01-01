@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 19:57 UTC",
- "count": 1243,
+ "updated": "2027-01-01 19:59 UTC",
+ "count": 1228,
  "jobs": [
   {
    "company": "MIT Lincoln Laboratory",
@@ -71,6 +71,20 @@
    "score": 9,
    "fit": "High",
    "hardwarePick": true,
+   "notes": ""
+  },
+  {
+   "company": "Adidas",
+   "role": "AI & Automation Engineering Intern - Software Engineering",
+   "type": "Software",
+   "locations": [
+    "Portland, OR"
+   ],
+   "posted": "2027-01-01",
+   "url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors",
+   "score": 8,
+   "fit": "High",
+   "hardwarePick": false,
    "notes": ""
   },
   {
@@ -1005,6 +1019,22 @@
    "notes": ""
   },
   {
+   "company": "Amazon",
+   "role": "Cloud Hardware Development Engineer Intern",
+   "type": "Hardware",
+   "locations": [
+    "Seattle, WA",
+    "Cupertino, CA",
+    "Denver, CO"
+   ],
+   "posted": "2026-12-31",
+   "url": "https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
+   "score": 4,
+   "fit": "High",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Moog",
    "role": "Software Engineer Intern",
    "type": "Hardware",
@@ -1638,20 +1668,6 @@
    "notes": ""
   },
   {
-   "company": "Publishers Circulation Fulfillment",
-   "role": "IT Intern - Software Development",
-   "type": "Software",
-   "locations": [
-    "Remote in USA"
-   ],
-   "posted": "2026-12-18",
-   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Motorola Solutions",
    "role": "Android Platform Software Engineer Intern",
    "type": "Software",
@@ -1964,22 +1980,6 @@
    "notes": ""
   },
   {
-   "company": "Microsoft",
-   "role": "Software Engineer Intern - CoreAI",
-   "type": "Software",
-   "locations": [
-    "SF",
-    "Redmond, WA",
-    "NYC"
-   ],
-   "posted": "2026-12-07",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "State of North Carolina",
    "role": "Application Development Intern",
    "type": "Software",
@@ -2159,64 +2159,6 @@
    ],
    "posted": "2026-12-02",
    "url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Robinhood",
-   "role": "Software Engineer Intern - iOS",
-   "type": "Software",
-   "locations": [
-    "Menlo Park, CA"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Bandwidth",
-   "role": "Data Platform Engineer Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Raleigh, NC"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "West Bend Insurance",
-   "role": "IT Intern - IT Software Engineer",
-   "type": "Software",
-   "locations": [
-    "Madison, WI",
-    "West Bend, WI"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false",
-   "score": 4,
-   "fit": "High",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Moloco",
-   "role": "Software Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "Seattle, WA",
-    "Menlo Park, CA"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
    "score": 4,
    "fit": "High",
    "hardwarePick": false,
@@ -2545,6 +2487,21 @@
    "notes": ""
   },
   {
+   "company": "IBM",
+   "role": "AI Native Hardware & Software Codesign Intern",
+   "type": "AI/ML",
+   "locations": [
+    "San Jose, CA",
+    "Yorktown Heights, NY"
+   ],
+   "posted": "2026-12-31",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "DC Water",
    "role": "Summer Intern Project Management Information Systems Analyst",
    "type": "AI/ML",
@@ -2714,20 +2671,6 @@
   },
   {
    "company": "MIT Lincoln Laboratory",
-   "role": "Human Health and Performance Systems Co-op",
-   "type": "AI/ML",
-   "locations": [
-    "Lexington, MA"
-   ],
-   "posted": "2026-12-26",
-   "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "MIT Lincoln Laboratory",
    "role": "Summer Research Program Intern - Systems & Architectures, Group",
    "type": "AI/ML",
    "locations": [
@@ -2889,20 +2832,6 @@
    ],
    "posted": "2026-12-26",
    "url": "https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "New York Power Authority",
-   "role": "AI Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "White Plains, NY"
-   ],
-   "posted": "2026-12-26",
-   "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -4100,14 +4029,29 @@
    "notes": ""
   },
   {
-   "company": "W.W. Grainger",
-   "role": "Applied Machine Learning Intern - Applied Machine Learning",
+   "company": "Bandwidth",
+   "role": "Data Platform Engineer Intern",
    "type": "AI/ML",
    "locations": [
-    "Chicago, IL"
+    "Raleigh, NC"
    ],
    "posted": "2026-12-01",
-   "url": "https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors",
+   "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
+   "score": 3,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "West Bend Insurance",
+   "role": "IT Intern - IT Software Engineer",
+   "type": "Software",
+   "locations": [
+    "Madison, WI",
+    "West Bend, WI"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -4115,73 +4059,14 @@
   },
   {
    "company": "Moloco",
-   "role": "Machine Learning Engineer Intern",
-   "type": "AI/ML",
+   "role": "Software Engineer Intern",
+   "type": "Software",
    "locations": [
     "Seattle, WA",
     "Menlo Park, CA"
    ],
    "posted": "2026-12-01",
-   "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Formlabs",
-   "role": "Business Systems Engineer Intern",
-   "type": "Software",
-   "locations": [
-    "Somerville, MA"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "SharkNinja",
-   "role": "Applied AI and Analytics Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Miami, FL",
-    "Needham, MA"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Netflix",
-   "role": "Machine Learning Engineer Intern",
-   "type": "AI/ML",
-   "locations": [
-    "LA",
-    "Los Gatos, CA",
-    "NYC"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "OpenSesame",
-   "role": "AI Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Remote in USA"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://boards.greenhouse.io/opensesame/jobs/8435502",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -4559,20 +4444,6 @@
    ],
    "posted": "2026-11-11",
    "url": "https://jobs.ashbyhq.com/allpurpose/e345d985-1d90-481b-a0c2-71bca08796fe/application?embed=true",
-   "score": 3,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "REGENT",
-   "role": "Mission Software Engineering Intern",
-   "type": "Software",
-   "locations": [
-    "North Kingstown, RI"
-   ],
-   "posted": "2026-11-10",
-   "url": "https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa/application?embed=true",
    "score": 3,
    "fit": "Medium",
    "hardwarePick": false,
@@ -7014,6 +6885,94 @@
    "notes": ""
   },
   {
+   "company": "W.W. Grainger",
+   "role": "Applied Machine Learning Intern - Applied Machine Learning",
+   "type": "AI/ML",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors",
+   "score": 2,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Moloco",
+   "role": "Machine Learning Engineer Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Seattle, WA",
+    "Menlo Park, CA"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+   "score": 2,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Formlabs",
+   "role": "Business Systems Engineer Intern",
+   "type": "Software",
+   "locations": [
+    "Somerville, MA"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
+   "score": 2,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "SharkNinja",
+   "role": "Applied AI and Analytics Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Miami, FL",
+    "Needham, MA"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006",
+   "score": 2,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Netflix",
+   "role": "Machine Learning Engineer Intern",
+   "type": "AI/ML",
+   "locations": [
+    "LA",
+    "Los Gatos, CA",
+    "NYC"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+   "score": 2,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "OpenSesame",
+   "role": "AI Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Remote in USA"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://boards.greenhouse.io/opensesame/jobs/8435502",
+   "score": 2,
+   "fit": "Medium",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "Thornton Tomasetti",
    "role": "AI & Computer Vision Intern",
    "type": "AI/ML",
@@ -7178,20 +7137,6 @@
    ],
    "posted": "2026-11-20",
    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641",
-   "score": 2,
-   "fit": "Medium",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "GlobalFoundries",
-   "role": "AI-Enabled Device Modeling Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Malta, NY"
-   ],
-   "posted": "2026-11-20",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling-Intern--Summer-2027-_JR-2604437",
    "score": 2,
    "fit": "Medium",
    "hardwarePick": false,
@@ -8784,6 +8729,48 @@
    "notes": ""
   },
   {
+   "company": "Synopsys",
+   "role": "Technical-Engineering Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Morrisville, NC"
+   ],
+   "posted": "2026-12-31",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20046",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Synopsys",
+   "role": "Technical-Engineering Intern",
+   "type": "Software",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "posted": "2026-12-31",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20525",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Empower",
+   "role": "Data Scientist Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Greenwood Village, CO"
+   ],
+   "posted": "2026-12-31",
+   "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444",
+   "score": 1,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
    "company": "DC Water",
    "role": "Water Infrastructure Intern",
    "type": "AI/ML",
@@ -9072,20 +9059,6 @@
    ],
    "posted": "2026-12-28",
    "url": "https://mtsi-va.eightfold.ai/careers/job/1133916569076",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Gallo",
-   "role": "Geospatial Data Science Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Modesto, CA"
-   ],
-   "posted": "2026-12-28",
-   "url": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -9512,20 +9485,6 @@
    "notes": ""
   },
   {
-   "company": "New York Power Authority",
-   "role": "Data Management Intern",
-   "type": "AI/ML",
-   "locations": [
-    "White Plains, NY"
-   ],
-   "posted": "2026-12-26",
-   "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Mitsubishi Electric Research Laboratories",
    "role": "Radar/Sensor Reasoning Models Intern",
    "type": "AI/ML",
@@ -9892,20 +9851,6 @@
   },
   {
    "company": "Seagate Technology",
-   "role": "AFM Software and Data Analytics Development Intern",
-   "type": "Software",
-   "locations": [
-    "United States"
-   ],
-   "posted": "2026-12-22",
-   "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Seagate Technology",
    "role": "Semiconductor Equipment Engineering Intern",
    "type": "AI/ML",
    "locations": [
@@ -9927,20 +9872,6 @@
    ],
    "posted": "2026-12-22",
    "url": "https://seagatecareers.com/job/Bloomington-Recording-Subsystem-Modeling-and-Optimization-Internship-Summer-2027-MN/1456888500/?ats=successfactors",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Seagate Technology",
-   "role": "Reader Characterization Intern",
-   "type": "Hardware",
-   "locations": [
-    "United States"
-   ],
-   "posted": "2026-12-22",
-   "url": "https://seagatecareers.com/job/Bloomington-Reader-Characterization-Intern-Summer-2027-MN/1443691900/?ats=successfactors",
    "score": 1,
    "fit": "Low",
    "hardwarePick": false,
@@ -12156,147 +12087,6 @@
    "notes": ""
   },
   {
-   "company": "iHeartMedia",
-   "role": "Sales Research Insights Intern",
-   "type": "AI/ML",
-   "locations": [
-    "NYC"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "GoFundMe",
-   "role": "Decision Science Intern",
-   "type": "AI/ML",
-   "locations": [
-    "SF"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Wayve",
-   "role": "Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "BlackRock",
-   "role": "CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
-   "type": "AI/ML",
-   "locations": [
-    "NYC"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "RaceTrac",
-   "role": "Data Science Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "RaceTrac",
-   "role": "Compliance Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Ralliant",
-   "role": "Software Architecture Intern",
-   "type": "Software",
-   "locations": [
-    "Beaverton, OR"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Microsoft",
-   "role": "Research Intern - Mind Gliders",
-   "type": "AI/ML",
-   "locations": [
-    "Cambridge, MA",
-    "Redmond, WA"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Skyworks",
-   "role": "Component Engineering Co-op",
-   "type": "Hardware",
-   "locations": [
-    "Irvine, CA"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Girl Scouts of Eastern Missouri",
-   "role": "Data Quality Intern",
-   "type": "AI/ML",
-   "locations": [
-    "St. Louis, MO"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "SambaNova Systems",
    "role": "DFT Engineer Intern",
    "type": "Hardware",
@@ -12697,20 +12487,6 @@
    "notes": ""
   },
   {
-   "company": "HF Sinclair",
-   "role": "IT Data Analytics Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Dallas, TX"
-   ],
-   "posted": "2026-09-15",
-   "url": "https://careers.hfsinclair.com/job/Dallas-IT-Data-Analytics-Intern-TX-75219/1430072400/?ats=successfactors",
-   "score": 1,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
    "company": "Constellation Energy",
    "role": "Business Performance & Analytics Intern",
    "type": "AI/ML",
@@ -12925,20 +12701,6 @@
    "notes": ""
   },
   {
-   "company": "Idaho National Laboratory",
-   "role": "Automated Spectrum Test System Development Intern - Aspect",
-   "type": "Software",
-   "locations": [
-    "Idaho Falls, ID"
-   ],
-   "posted": "2026-12-30",
-   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": "Defense/gov: often requires U.S. citizenship"
-  },
-  {
    "company": "Ayar Labs",
    "role": "Optical Packaging Intern - Optical Validation & Statistical Analysis",
    "type": "Hardware",
@@ -13035,6 +12797,147 @@
    "fit": "Low",
    "hardwarePick": false,
    "notes": "Defense/gov: often requires U.S. citizenship"
+  },
+  {
+   "company": "iHeartMedia",
+   "role": "Sales Research Insights Intern",
+   "type": "AI/ML",
+   "locations": [
+    "NYC"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "GoFundMe",
+   "role": "Decision Science Intern",
+   "type": "AI/ML",
+   "locations": [
+    "SF"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Wayve",
+   "role": "Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "BlackRock",
+   "role": "CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
+   "type": "AI/ML",
+   "locations": [
+    "NYC"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "RaceTrac",
+   "role": "Data Science Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "RaceTrac",
+   "role": "Compliance Intern",
+   "type": "AI/ML",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Ralliant",
+   "role": "Software Architecture Intern",
+   "type": "Software",
+   "locations": [
+    "Beaverton, OR"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Microsoft",
+   "role": "Research Intern - Mind Gliders",
+   "type": "AI/ML",
+   "locations": [
+    "Cambridge, MA",
+    "Redmond, WA"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Skyworks",
+   "role": "Component Engineering Co-op",
+   "type": "Hardware",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
+  },
+  {
+   "company": "Girl Scouts of Eastern Missouri",
+   "role": "Data Quality Intern",
+   "type": "AI/ML",
+   "locations": [
+    "St. Louis, MO"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679",
+   "score": 0,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": ""
   },
   {
    "company": "S&T Bank",
@@ -15798,126 +15701,6 @@
   },
   {
    "company": "Navy Federal",
-   "role": "Summer Associate Intern - Business Intelligence & Data Analytics",
-   "type": "AI/ML",
-   "locations": [
-    "Winchester, VA",
-    "Pensacola, FL",
-    "Vienna, VA"
-   ],
-   "posted": "2026-09-09",
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32107",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Navy Federal",
-   "role": "Data Scientist Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Winchester, VA",
-    "Pensacola, FL",
-    "Vienna, VA"
-   ],
-   "posted": "2026-09-09",
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32081",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Navy Federal",
-   "role": "Data Scientist Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Vienna, VA"
-   ],
-   "posted": "2026-09-09",
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32079",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Navy Federal",
-   "role": "Summer Associate Internship - Fraud Data Governance",
-   "type": "AI/ML",
-   "locations": [
-    "Vienna, VA"
-   ],
-   "posted": "2026-09-09",
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32310",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Navy Federal",
-   "role": "Business Intelligence Analyst Summer Associate Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Vienna, VA"
-   ],
-   "posted": "2026-09-09",
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32330",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Navy Federal",
-   "role": "Business Intelligence Analyst Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Winchester, VA",
-    "Virginia Beach, VA",
-    "Pensacola, FL",
-    "Jacksonville, FL",
-    "Vienna, VA"
-   ],
-   "posted": "2026-09-09",
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32031",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Navy Federal",
-   "role": "Business Intelligence Analyst Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Vienna, VA"
-   ],
-   "posted": "2026-09-09",
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32080",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Navy Federal",
-   "role": "Data Scientist Intern",
-   "type": "AI/ML",
-   "locations": [
-    "Vienna, VA"
-   ],
-   "posted": "2026-09-09",
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32337",
-   "score": 0,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": ""
-  },
-  {
-   "company": "Navy Federal",
    "role": "Data Scientist Intern",
    "type": "AI/ML",
    "locations": [
@@ -17277,21 +17060,6 @@
    "notes": ""
   },
   {
-   "company": "Anduril",
-   "role": "Optical Engineer Intern",
-   "type": "Hardware",
-   "locations": [
-    "Waltham, MA",
-    "Boulder, CO"
-   ],
-   "posted": "2026-12-01",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313298007",
-   "score": -2,
-   "fit": "Low",
-   "hardwarePick": false,
-   "notes": "Defense/gov: often requires U.S. citizenship"
-  },
-  {
    "company": "Cirrus Logic",
    "role": "Analog Design Engineer Intern",
    "type": "Hardware",
@@ -17304,6 +17072,21 @@
    "fit": "Low",
    "hardwarePick": false,
    "notes": ""
+  },
+  {
+   "company": "Anduril",
+   "role": "Optical Engineer Intern",
+   "type": "Hardware",
+   "locations": [
+    "Waltham, MA",
+    "Boulder, CO"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313298007",
+   "score": -3,
+   "fit": "Low",
+   "hardwarePick": false,
+   "notes": "Defense/gov: often requires U.S. citizenship"
   },
   {
    "company": "Draper",
